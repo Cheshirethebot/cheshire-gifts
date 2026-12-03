@@ -256,8 +256,21 @@ def main():
         c0 = make_ctx(page["slug"] + "/")
         body = page["body"].replace("{{email}}", f'<a href="mailto:{site["email"]}">{site["email"]}</a>' if page.get("policy") else site["email"]).replace("{{endpoint}}", site["contact_webhook"]).replace("{{contact}}", cl)
         body = body.replace("{{company}}", site["company"]).replace("{{updated}}", site["policies_updated"])
+        body = body.replace("{{seller}}", site.get("amazon_seller", site["amazon_store"]))
         body = re.sub(r"\{\{u:([^}]*)\}\}", lambda m: c0["u"](m.group(1)), body)
         render("page.html", page["slug"] + "/", title=page["title"], description=page["description"], body=Markup(body), form=page.get("form", False), policy=page.get("policy", False), ldj=[])
+    # dynamic QR short links: /<key>/ sends visitors on to the target in site.json (not in the sitemap, not indexed)
+    for key, target in site.get("short_links", {}).items():
+        if key.startswith("_"):
+            continue
+        c0 = make_ctx(f"{key}/")
+        dest = target if target.startswith("http") else (c0["r"] + target.split("?")[0] + ("index.html" if PREVIEW else "") + ("?" + target.split("?", 1)[1] if "?" in target and not PREVIEW else "")) if PREVIEW else "/" + target
+        d = OUT / key
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Cheshire Gifts</title>'
+            f'<meta http-equiv="refresh" content="0;url={Markup.escape(dest)}"><script>location.replace({json.dumps(dest)})</script></head>'
+            f'<body><p><a href="{Markup.escape(dest)}">Continue to Cheshire Gifts help</a></p></body></html>', encoding="utf-8")
+
     render("policies.html", "policies/", title="Policies", description="Privacy, terms, returns, shipping, allergens, accessibility and cookies at Cheshire Gifts.",
            policies=[p for p in pages if p.get("policy")], ldj=[])
     render("404.html", "404.html", title="Page not found", description="This page does not exist.", products=evergreen, ldj=[], noindex=True)

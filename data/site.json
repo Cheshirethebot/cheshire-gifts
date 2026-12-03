@@ -132,5 +132,10 @@
   }
  ],
  "cart_add": "https://www.amazon.com/gp/aws/cart/add.html?ASIN.1={a1}&Quantity.1=1&ASIN.2={a2}&Quantity.2=1",
- "policies_updated": "3 December 2026"
+ "policies_updated": "3 December 2026",
+ "amazon_seller": "https://www.amazon.com/sp?seller=A4K6AQZ9YW4ZA",
+ "short_links": {
+  "_note": "Dynamic QR codes. A printed code opens https://cheshire.gifts/<key>/ and is sent on to the target below. Change the target here and push: the printed code stays the same.",
+  "s": "gift-help/?utm_source=box&utm_medium=qr&utm_campaign=box-help"
+ }
 }

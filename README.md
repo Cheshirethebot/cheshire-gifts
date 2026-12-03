@@ -10,6 +10,7 @@ Static brand site for **Cheshire Gifts** (CK Ventures LLC). Every Buy button ope
 | `tools/images.py` | Makes AVIF + WebP in 3 widths from `assets/` into `img/` (originals of product and OpenArt images live on Google Drive) |
 | `img/` | Web images used by the pages (generated, committed) |
 | `deploy/server-setup.ps1` | One-time server setup: the server pulls `public/` from main every 2 minutes (no token, public repo); Caddy region for cheshire.gifts (www and cheshire-gifts.com redirect). Check the live commit at https://cheshire.gifts/_deploy.json |
+| `print/qr/` | Box QR code (https://cheshire.gifts/s/) in SVG, PDF, EPS and PNG, black and teal, plus a box panel mock-up. The code is dynamic: change `short_links.s` in `data/site.json` and push to send it somewhere else; reprinting is never needed |
 | `docs/` | Monthly review checklist, weekly blog procedure |
 
 Setup: `pip install jinja2 markdown pillow` then `python tools/images.py && python build.py`.

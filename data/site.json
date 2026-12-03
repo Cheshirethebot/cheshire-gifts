@@ -1,0 +1,136 @@
+{
+ "name": "Cheshire Gifts",
+ "domain": "https://cheshire.gifts",
+ "company": "CK Ventures LLC",
+ "email": "solutions@cheshire-gifts.com",
+ "amazon_store": "https://www.amazon.com/s?k=Cheshire+Gifts",
+ "amazon_link": "https://www.amazon.com/dp/{asin}?{tag}",
+ "contact_webhook": "",
+ "noindex": true,
+ "nav": [
+  {
+   "title": "Jerky gifts",
+   "href": "jerky-gifts/"
+  },
+  {
+   "title": "Movie night",
+   "href": "movie-night/"
+  },
+  {
+   "title": "Snack trays",
+   "href": "snack-trays/"
+  },
+  {
+   "title": "Scratch cards",
+   "href": "scratch-cards/"
+  }
+ ],
+ "min_rating_shown": 4.4,
+ "home_title": "Cheshire Gifts: Jerky Gift Baskets and Movie Night Gift Sets",
+ "home_description": "Jerky gift baskets for men, movie night gift sets and movie scratch-off cards from a US small business since 2020. Gift-ready, delivered by Amazon.",
+ "attribution": {},
+ "track_endpoint": "",
+ "max_rank_shown": 1,
+ "evergreen": [
+  "B0FS7WW34H",
+  "B0FVG3TQQ7",
+  "B0FS7WY5Z4",
+  "B0FSD3J6S5"
+ ],
+ "occasion_nav": [
+  {
+   "title": "Christmas",
+   "href": "christmas/"
+  },
+  {
+   "title": "Valentine's Day",
+   "href": "valentines/"
+  },
+  {
+   "title": "Easter",
+   "href": "easter/"
+  },
+  {
+   "title": "Father's Day",
+   "href": "fathers-day/"
+  },
+  {
+   "title": "Halloween",
+   "href": "halloween/"
+  },
+  {
+   "title": "Birthday gifts for men",
+   "href": "birthday-gifts-for-men/"
+  },
+  {
+   "title": "Anniversary gifts for him",
+   "href": "anniversary-gifts-for-him/"
+  }
+ ],
+ "seasons": [
+  {
+   "id": "valentines",
+   "from": "01-15",
+   "to": "02-14",
+   "collection": "valentines",
+   "label": "Valentine's gifts",
+   "eyebrow": "Valentine's Day is coming",
+   "img": "oa/valentines",
+   "promo": "Ordering for Valentine's Day? Check the delivery date on Amazon before you pay.",
+   "cta": "Shop Valentine's gifts"
+  },
+  {
+   "id": "easter",
+   "from": "03-01",
+   "to": "04-20",
+   "collection": "easter",
+   "label": "Easter gifts",
+   "eyebrow": "Easter gifts",
+   "img": "oa/easter",
+   "cta": "Shop Easter gifts"
+  },
+  {
+   "id": "fathers-day",
+   "from": "05-20",
+   "to": "06-21",
+   "collection": "fathers-day",
+   "label": "Father's Day gifts",
+   "eyebrow": "Father's Day gifts",
+   "img": "oa/fathers-day",
+   "cta": "Shop Father's Day gifts"
+  },
+  {
+   "id": "halloween",
+   "from": "09-25",
+   "to": "10-31",
+   "collection": "halloween",
+   "label": "Halloween gifts",
+   "eyebrow": "Halloween movie nights",
+   "img": "oa/halloween",
+   "cta": "Shop Halloween gifts"
+  },
+  {
+   "id": "christmas",
+   "from": "11-01",
+   "to": "12-25",
+   "collection": "christmas",
+   "label": "Christmas gifts",
+   "eyebrow": "Christmas gifts are here",
+   "img": "oa/christmas",
+   "promo": "Ordering for Christmas? Check the delivery date on Amazon before you pay.",
+   "cta": "Shop Christmas gifts"
+  },
+  {
+   "id": "evergreen",
+   "from": "01-01",
+   "to": "12-31",
+   "collection": "jerky-gifts",
+   "label": "Shop gifts",
+   "eyebrow": "US small business since 2020",
+   "img": "oa/hero-parlour",
+   "cta": "Shop gifts"
+  }
+ ],
+ "cart_add": "https://www.amazon.com/gp/aws/cart/add.html?ASIN.1={a1}&Quantity.1=1&ASIN.2={a2}&Quantity.2=1",
+ "policies_updated": "3 December 2026"
+}

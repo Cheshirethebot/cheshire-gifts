@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ title }}{% if title|length < 44 %} | {{ site.name }}{% endif %}</title>
+<meta name="description" content="{{ description }}">
+{% if site.noindex or noindex %}<meta name="robots" content="noindex">{% endif %}
+<link rel="canonical" href="{{ canon }}">
+<meta name="theme-color" content="#0E4A5B">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:type" content="{% if p %}product{% elif g %}article{% else %}website{% endif %}">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ canon }}">
+<meta property="og:image" content="{{ og_img or (site.domain ~ '/og.jpg') }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="{{ r }}static/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ r }}static/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+{% block head %}{% endblock %}
+<link rel="stylesheet" href="{{ r }}static/site.css?v={{ css_hash }}">
+<link rel="icon" href="{{ r }}favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{{ r }}favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="{{ r }}apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Cheshire Gifts blog" href="{{ site.domain }}/blog/feed.xml">
+{% for x in ldj %}{{ x }}{% endfor %}
+<script defer src="{{ r }}static/site.js?v={{ css_hash }}"></script>
+</head>
+<body{% if mbar %} class="has-mbar"{% endif %} data-track="{{ site.track_endpoint }}">
+{% include "_icons.html" %}
+<a class="skip" href="#main">Skip to content</a>
+{% if season.promo %}<div class="promo">{{ season.promo }} <a href="{{ u(season.collection ~ '/') }}">{{ season.label }}</a></div>{% endif %}
+<header class="top"><div class="wrap">
+<a class="logo" href="{{ u('') }}" aria-label="Cheshire Gifts home"><img src="{{ r }}img/brand/logo-480.webp" alt="Cheshire Gifts" width="85" height="42"></a>
+<nav class="nav" id="nav" aria-label="Main">
+<div class="dd"><button type="button" aria-expanded="false">Shop</button><ul>
+{% for n in site.nav %}<li><a href="{{ u(n.href) }}">{{ n.title }}</a></li>{% endfor %}
+<li><a href="{{ u('all/') }}">All gifts</a></li></ul></div>
+<div class="dd"><button type="button" aria-expanded="false">Gifts for</button><ul>
+{% for lp in nav_landing %}<li><a href="{{ u(lp.slug ~ '/') }}">{{ lp.title }}</a></li>{% endfor %}</ul></div>
+<div class="dd"><button type="button" aria-expanded="false">Occasions</button><ul>
+{% for n in site.occasion_nav %}<li><a href="{{ u(n.href) }}">{{ n.title }}</a></li>{% endfor %}</ul></div>
+<a href="{{ u('gift-finder/') }}"{% if path == 'gift-finder/' %} aria-current="page"{% endif %}>Gift finder</a>
+<a href="{{ u('blog/') }}"{% if path.startswith('blog/') %} aria-current="page"{% endif %}>Blog</a>
+<a href="{{ u('about/') }}"{% if path == 'about/' %} aria-current="page"{% endif %}>About</a>
+<a href="{{ u('help/') }}"{% if path == 'help/' %} aria-current="page"{% endif %}>Help</a>
+</nav>
+<a class="btn" href="{{ u(season.collection ~ '/') }}">{{ season.label }}</a>
+<button class="menu" type="button" aria-controls="nav" aria-expanded="false"><svg width="24" height="24" aria-hidden="true"><use href="#i-menu"/></svg><span class="vh">Menu</span></button>
+</div></header>
+<main id="main">{% block main %}{% endblock %}</main>
+<footer><div class="wrap">
+<div><a class="logo" href="{{ u('') }}"><img src="{{ r }}img/brand/logo-480.webp" alt="Cheshire Gifts" width="94" height="46" loading="lazy"></a>
+<p style="margin-top:14px">An American small business making jerky gift baskets, movie night gift sets and movie scratch cards since 2020. Every order is placed, shipped and supported by Amazon.</p></div>
+<div><h3>Shop</h3><ul>{% for n in site.nav %}<li><a href="{{ u(n.href) }}">{{ n.title }}</a></li>{% endfor %}<li><a href="{{ u('christmas/') }}">Christmas</a></li><li><a href="{{ u('all/') }}">All gifts</a></li></ul></div>
+<div><h3>Gift ideas</h3><ul>{% for lp in nav_landing[:5] %}<li><a href="{{ u(lp.slug ~ '/') }}">{{ lp.title }}</a></li>{% endfor %}<li><a href="{{ u('gift-finder/') }}">Gift finder</a></li><li><a href="{{ u('blog/') }}">Blog</a></li></ul></div>
+<div><h3>Help</h3><ul><li><a href="{{ u('about/') }}">About us</a></li><li><a href="{{ u('help/') }}">Help center</a></li><li><a href="{{ u('contact/') }}">Contact</a></li></ul>
+<h3 style="margin-top:20px">Policies</h3><ul>{% for x in policy_pages %}<li><a href="{{ u(x.slug ~ '/') }}">{{ x.title }}</a></li>{% endfor %}</ul></div>
+<p class="fine">© 2026 Cheshire Gifts, a brand of {{ site.company }}. Amazon is a trademark of Amazon.com, Inc. or its affiliates. Prices and availability are taken from Amazon and may change; the price on Amazon at checkout applies.</p>
+</div></footer>
+</body>
+</html>

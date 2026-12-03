@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% from "_card.html" import card with context %}
+{% block head %}{{ preload(lp.img, '100vw') }}{% endblock %}
+{% block main %}
+<section class="phead">
+{{ pic(lp.img, '100vw', '', eager=True, fill=True) }}
+<div class="wrap">
+<p class="crumbs"><a href="{{ u('') }}">Home</a> / {{ lp.title }}</p>
+<h1>{{ lp.title }}</h1>
+<p>{{ lp.intro }}</p>
+</div></section>
+<section class="band" style="padding-top:28px"><div class="wrap">
+<div class="grid">{% for p in items %}{{ card(p, 'landing-' ~ lp.slug, '(max-width:640px) 46vw, (max-width:980px) 33vw, 280px') }}{% endfor %}</div>
+</div></section>
+<section class="band wall"><div class="wrap prose">
+{% for h, t in lp.body %}<h2>{{ h }}</h2><p>{{ t }}</p>{% endfor %}
+<p style="margin-top:22px"><a class="btn" href="{{ u('gift-finder/') }}">Try the gift finder</a></p>
+</div></section>
+<section class="band"><div class="wrap">
+<div class="head"><h2>More gift ideas</h2></div>
+<div class="who">{% for x in nav_landing if x.slug != lp.slug %}<a href="{{ u(x.slug ~ '/') }}">{{ pic(x.img, '44px', '') }}{{ x.title }}</a>{% endfor %}</div>
+</div></section>
+{% endblock %}

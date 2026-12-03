@@ -1,0 +1,184 @@
+{
+ "B0FS7WW34H": {
+  "n": 7,
+  "ranks": [
+   {
+    "title": "Meat & Seafood Gifts",
+    "rank": 2
+   }
+  ],
+  "item_weight": null,
+  "ingredients": "Beef Jerky Gift Basket For Men",
+  "allergen": []
+ },
+ "B0FXGJ581C": {
+  "n": 6,
+  "ranks": [
+   {
+    "title": "Meat & Seafood Gifts",
+    "rank": 2
+   }
+  ],
+  "item_weight": null,
+  "ingredients": "Chistmas Beef Jerky Gift Basket For Men",
+  "allergen": []
+ },
+ "B0FS7WY5Z4": {
+  "n": 7,
+  "ranks": [
+   {
+    "title": "Meat & Seafood Gifts",
+    "rank": 2
+   }
+  ],
+  "item_weight": null,
+  "ingredients": "3 Portions of Nuts",
+  "allergen": [
+   "nut"
+  ]
+ },
+ "B0FVG3TQQ7": {
+  "n": 5,
+  "ranks": [
+   {
+    "title": "Snack Food Gifts",
+    "rank": 38
+   }
+  ],
+  "item_weight": {
+   "unit": "pounds",
+   "value": 2,
+   "marketplace_id": "ATVPDKIKX0DER"
+  },
+  "ingredients": "Candy",
+  "allergen": []
+ },
+ "B0FXXZKL6B": {
+  "n": 6,
+  "ranks": [
+   {
+    "title": "Snack Food Gifts",
+    "rank": 38
+   }
+  ],
+  "item_weight": {
+   "unit": "pounds",
+   "value": 2,
+   "marketplace_id": "ATVPDKIKX0DER"
+  },
+  "ingredients": "Candy",
+  "allergen": []
+ },
+ "B0FXGL6K23": {
+  "n": 5,
+  "ranks": [
+   {
+    "title": "Snack Food Gifts",
+    "rank": 38
+   }
+  ],
+  "item_weight": {
+   "unit": "pounds",
+   "value": 2,
+   "marketplace_id": "ATVPDKIKX0DER"
+  },
+  "ingredients": "Candy Movie Box",
+  "allergen": []
+ },
+ "B0HDQ7JQB1": {
+  "n": 5,
+  "ranks": [
+   {
+    "title": "Snack Food Gifts",
+    "rank": 38
+   }
+  ],
+  "item_weight": {
+   "unit": "pounds",
+   "value": 2,
+   "marketplace_id": "ATVPDKIKX0DER"
+  },
+  "ingredients": "Candy",
+  "allergen": []
+ },
+ "B0FSD3J6S5": {
+  "n": 6,
+  "ranks": [
+   {
+    "title": "Disposable Serving Trays",
+    "rank": 11
+   },
+   {
+    "title": "Snack Bowls",
+    "rank": 206
+   }
+  ],
+  "item_weight": null,
+  "ingredients": "",
+  "allergen": []
+ },
+ "B0FXGTH19L": {
+  "n": 6,
+  "ranks": [
+   {
+    "title": "Disposable Serving Trays",
+    "rank": 11
+   }
+  ],
+  "item_weight": null,
+  "ingredients": "",
+  "allergen": []
+ },
+ "B0FS7X122L": {
+  "n": 6,
+  "ranks": [
+   {
+    "title": "Disposable Serving Trays",
+    "rank": 11
+   },
+   {
+    "title": "Food Container Sets",
+    "rank": 769
+   }
+  ],
+  "item_weight": null,
+  "ingredients": "",
+  "allergen": []
+ },
+ "B0FY3LP3CC": {
+  "n": 6,
+  "ranks": [
+   {
+    "title": "Party Games & Activities",
+    "rank": 472
+   }
+  ],
+  "item_weight": null,
+  "ingredients": "",
+  "allergen": []
+ },
+ "B0H5WSCZSX": {
+  "n": 6,
+  "ranks": [
+   {
+    "title": "Food & Drink Advent Calendars",
+    "rank": 105
+   }
+  ],
+  "item_weight": null,
+  "ingredients": "",
+  "allergen": []
+ },
+ "B0FS7VQJ38": {
+  "n": 6,
+  "ranks": [
+   {
+    "title": "Party Games & Activities",
+    "rank": 3265
+   }
+  ],
+  "item_weight": null,
+  "ingredients": "",
+  "allergen": []
+ }
+}

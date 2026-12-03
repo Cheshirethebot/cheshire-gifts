@@ -1,0 +1,17 @@
+{"_note": "Weekly blog queue. The scheduled task takes the first item with status 'planned' whose date is today or earlier (or the next one), writes it, then sets status 'published' and the slug. Add or reorder topics freely; keep seasonal ones 3 to 6 weeks before the occasion.",
+ "posts": [
+  {"date": "2026-12-08", "topic": "Last-minute Christmas gifts for men (and how to check they arrive in time on Amazon)", "keyword": "last minute christmas gifts for men", "products": ["B0FXGJ581C", "B0FS7WW34H", "B0FY3LP3CC"], "status": "planned"},
+  {"date": "2026-12-15", "topic": "New Year's Eve at home: party snack and movie night ideas", "keyword": "new years eve at home ideas", "products": ["B0FSD3J6S5", "B0FVG3TQQ7"], "status": "planned"},
+  {"date": "2026-12-22", "topic": "How to host a holiday movie marathon", "keyword": "holiday movie marathon", "products": ["B0FXGTH19L", "B0FY3LP3CC", "B0H5WSCZSX"], "status": "planned"},
+  {"date": "2026-12-29", "topic": "A movie a week: how to run a 52-film challenge with your family or partner", "keyword": "52 movie challenge", "products": ["B0FY3LP3CC", "B0FS7VQJ38", "B0FSD3J6S5"], "status": "planned"},
+  {"date": "2027-01-05", "topic": "Game day snack ideas for watching football at home", "keyword": "game day snack ideas", "products": ["B0FSD3J6S5", "B0FS7WW34H"], "status": "planned"},
+  {"date": "2027-01-12", "topic": "Valentine's Day gifts for him that aren't cheesy", "keyword": "valentines gifts for him", "products": ["B0FS7WY5Z4", "B0FXXZKL6B"], "status": "planned"},
+  {"date": "2027-01-19", "topic": "Valentine's gift basket ideas for him", "keyword": "valentines gift basket for him", "products": ["B0FS7WW34H", "B0FXXZKL6B"], "status": "planned"},
+  {"date": "2027-01-26", "topic": "Thank-you gifts for coworkers and clients that get eaten, not regifted", "keyword": "thank you gifts for coworkers", "products": ["B0FS7WW34H", "B0FS7X122L"], "status": "planned"},
+  {"date": "2027-02-02", "topic": "Get well soon gift ideas for men", "keyword": "get well soon gifts for men", "products": ["B0FS7WW34H", "B0FVG3TQQ7"], "status": "planned"},
+  {"date": "2027-02-09", "topic": "Sleepover movie night ideas for kids", "keyword": "sleepover movie night ideas", "products": ["B0FSD3J6S5", "B0FVG3TQQ7"], "status": "planned"},
+  {"date": "2027-02-16", "topic": "Retirement gift ideas for men", "keyword": "retirement gifts for men", "products": ["B0FS7WY5Z4", "B0FXXZKL6B"], "status": "planned"},
+  {"date": "2027-02-23", "topic": "Easter basket ideas for adults and men", "keyword": "easter basket ideas for adults", "products": ["B0FS7WW34H", "B0FVG3TQQ7"], "status": "planned"},
+  {"date": "2027-03-02", "topic": "College care package ideas", "keyword": "college care package ideas", "products": ["B0FS7WW34H", "B0FVG3TQQ7"], "status": "planned"},
+  {"date": "2027-03-09", "topic": "Backyard movie night ideas for spring and summer", "keyword": "backyard movie night ideas", "products": ["B0FSD3J6S5", "B0FY3LP3CC"], "status": "planned"}
+ ]}

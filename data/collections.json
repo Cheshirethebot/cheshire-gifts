@@ -1,0 +1,99 @@
+[
+ {
+  "slug": "all",
+  "title": "All gifts",
+  "intro": "Every Cheshire Gifts set, ready to order on Amazon.",
+  "short": "All",
+  "seo_title": "All gifts",
+  "meta": "Every Cheshire Gifts set: jerky gift baskets, movie night gift sets, snack trays and movie scratch-off cards.",
+  "img": "oa/doorstep"
+ },
+ {
+  "slug": "jerky-gifts",
+  "title": "Jerky gift baskets",
+  "intro": "Beef jerky, meat sticks and more in our handmade jute gift bag. The gift for the man who has everything.",
+  "short": "Jerky",
+  "seo_title": "Jerky Gift Baskets for Men",
+  "meta": "Beef jerky gift baskets for men in a handmade jute bag: jerky sticks, beef bars and jerky packs. Gift-ready, delivered by Amazon.",
+  "img": "oa/jerky-flatlay"
+ },
+ {
+  "slug": "movie-night",
+  "title": "Movie night gift baskets",
+  "intro": "Snack trays, popcorn bags and theater candy for a proper night in.",
+  "short": "Movie night",
+  "seo_title": "Movie Night Gift Baskets",
+  "meta": "Movie night gift baskets with snack trays, retro popcorn bags and theater candy. A family or date night in a box.",
+  "img": "oa/family-movie-night"
+ },
+ {
+  "slug": "snack-trays",
+  "title": "Movie night snack trays",
+  "intro": "Popcorn boxes and snack trays for home cinema nights and parties.",
+  "short": "Snack trays",
+  "seo_title": "Movie Night Snack Trays and Popcorn Boxes",
+  "meta": "Movie night snack trays and popcorn boxes in 18 and 36 piece sets, for family movie nights and parties.",
+  "img": "oa/family-movie-night"
+ },
+ {
+  "slug": "scratch-cards",
+  "title": "Movie scratch-off cards",
+  "intro": "Scratch a card, reveal tonight's film. Christmas, horror and advent editions.",
+  "short": "Scratch cards",
+  "seo_title": "Movie Scratch-Off Cards",
+  "meta": "Movie scratch-off cards: scratch to reveal tonight's film. Christmas, horror and advent calendar editions.",
+  "img": "oa/scratch-card"
+ },
+ {
+  "slug": "christmas",
+  "title": "Christmas gifts",
+  "intro": "Jerky baskets, family movie night sets, scratch cards and a movie advent calendar.",
+  "short": "Christmas",
+  "seo_title": "Christmas Gift Baskets and Movie Night Sets",
+  "meta": "Christmas jerky gift baskets, Christmas movie night sets, scratch-off cards and a Christmas movie advent calendar.",
+  "img": "oa/christmas",
+  "pin": [
+   "B0FXGJ581C",
+   "B0FXGL6K23",
+   "B0H5WSCZSX",
+   "B0FY3LP3CC",
+   "B0FXGTH19L"
+  ]
+ },
+ {
+  "slug": "halloween",
+  "title": "Halloween gifts",
+  "intro": "Spooky movie nights and horror movie scratch cards.",
+  "short": "Halloween",
+  "seo_title": "Halloween Movie Night Gifts",
+  "meta": "Halloween movie night gift baskets, snack trays and horror movie scratch-off cards.",
+  "img": "oa/halloween"
+ },
+ {
+  "slug": "valentines",
+  "title": "Valentine's Day gifts",
+  "intro": "Our Valentine's jerky and movie night sets come back before Valentine's Day.",
+  "short": "Valentine's",
+  "seo_title": "Valentine's Day Gifts",
+  "meta": "Valentine's jerky gift baskets and movie night date boxes from Cheshire Gifts.",
+  "img": "oa/valentines"
+ },
+ {
+  "slug": "easter",
+  "title": "Easter gifts",
+  "intro": "Our Easter jerky and movie night baskets come back before Easter.",
+  "short": "Easter",
+  "seo_title": "Easter Gift Baskets",
+  "meta": "Easter jerky and movie night gift baskets from Cheshire Gifts.",
+  "img": "oa/easter"
+ },
+ {
+  "slug": "fathers-day",
+  "title": "Father's Day gifts",
+  "intro": "Our Father's Day jerky basket comes back before Father's Day.",
+  "short": "Father's Day",
+  "seo_title": "Father's Day Gifts",
+  "meta": "Father's Day jerky gift baskets from Cheshire Gifts.",
+  "img": "oa/fathers-day"
+ }
+]

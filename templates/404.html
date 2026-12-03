@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% from "_card.html" import card with context %}
+{% block main %}
+<section class="band"><div class="wrap" style="text-align:center">
+<h1>We are all mad here, but this page is missing</h1>
+<p class="lead" style="margin-inline:auto">The page you were looking for has vanished, grin and all. Try one of our favorites below, or go to the <a href="{{ u('') }}">home page</a>.</p>
+</div></section>
+<section class="band wall"><div class="wrap"><div class="grid">{% for p in products %}{{ card(p, '404', '(max-width:640px) 46vw, 280px') }}{% endfor %}</div></div></section>
+{% endblock %}

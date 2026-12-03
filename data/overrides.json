@@ -1,0 +1,256 @@
+{
+ "B0FS7WW34H": {
+  "slug": "jerky-gift-basket",
+  "name": "Jerky Gift Basket",
+  "line": "The classic",
+  "cols": [
+   "jerky-gifts"
+  ],
+  "order": 1,
+  "short": "A big mix of jerky sticks, beef jerky packs, beef bars, chicken and traditional jerky in our handmade jute gift bag.",
+  "facts": [
+   "Jerky sticks, large beef jerky packs, beef bars, chicken and traditional jerky",
+   "Handmade designer jute gift bag",
+   "Range of flavors and spice levels",
+   "Snacks have at least 9 days of shelf life left when they ship"
+  ],
+  "family": "jerky",
+  "style": "Classic",
+  "pair": "B0FXXZKL6B"
+ },
+ "B0FS7WY5Z4": {
+  "slug": "jerky-and-nuts-gift-basket",
+  "name": "Jerky & Nuts Gift Basket",
+  "line": "Jerky plus nuts",
+  "cols": [
+   "jerky-gifts"
+  ],
+  "order": 2,
+  "short": "Our jerky variety with nuts added, packed in the handmade jute gift bag.",
+  "facts": [
+   "Jerky sticks, beef jerky packs, beef bars, chicken and traditional jerky",
+   "Nuts added to the mix",
+   "Handmade designer jute gift bag",
+   "Snacks have at least 9 days of shelf life left when they ship"
+  ],
+  "family": "jerky",
+  "style": "With nuts",
+  "pair": "B0FY3LP3CC"
+ },
+ "B0FXGJ581C": {
+  "slug": "christmas-jerky-gift-basket",
+  "name": "Christmas Jerky Gift Basket",
+  "line": "Christmas",
+  "cols": [
+   "jerky-gifts",
+   "christmas"
+  ],
+  "order": 3,
+  "short": "Ten pieces for the meat lover: 8 premium beef jerky packs and 2 meat sticks in a festive red jute bag.",
+  "facts": [
+   "8 premium beef jerky packs",
+   "2 meat sticks",
+   "Festive red designer jute bag",
+   "Ready to give on Christmas morning"
+  ],
+  "family": "jerky",
+  "style": "Christmas",
+  "pair": "B0FY3LP3CC"
+ },
+ "B0FVG3TQQ7": {
+  "slug": "movie-night-gift-basket",
+  "name": "Movie Night Gift Basket",
+  "line": "Family movie night",
+  "cols": [
+   "movie-night"
+  ],
+  "order": 1,
+  "short": "Everything for a night in: snack trays, retro popcorn bags and a big box of theater candy.",
+  "facts": [
+   "2 easy-to-assemble movie night snack trays",
+   "2 retro popcorn bags",
+   "Theater candy assortment gift box",
+   "Candy has at least 5 days of shelf life left when it ships"
+  ],
+  "family": "movie",
+  "style": "Classic",
+  "pair": "B0FSD3J6S5"
+ },
+ "B0FXXZKL6B": {
+  "slug": "movie-night-gift-basket-with-scratch-cards",
+  "name": "Movie Night Gift Basket with Scratch Cards",
+  "line": "With scratch cards",
+  "cols": [
+   "movie-night"
+  ],
+  "order": 2,
+  "short": "Our movie night basket with movie scratch-off cards to pick what to watch.",
+  "facts": [
+   "2 movie night snack trays",
+   "2 retro popcorn bags",
+   "Theater candy assortment gift box",
+   "Movie scratch-off cards"
+  ],
+  "family": "movie",
+  "style": "With scratch cards",
+  "pair": "B0FSD3J6S5"
+ },
+ "B0FXGL6K23": {
+  "slug": "christmas-movie-night-gift-basket",
+  "name": "Christmas Movie Night Gift Basket",
+  "line": "Christmas",
+  "cols": [
+   "movie-night",
+   "christmas"
+  ],
+  "order": 3,
+  "short": "A Christmas movie night in a designer box: snack trays, popcorn bags, Christmas popcorn and candy.",
+  "facts": [
+   "2 Christmas movie night snack trays",
+   "4 popcorn bags",
+   "Christmas popcorn and candy assortment",
+   "Designer gift box"
+  ],
+  "family": "movie",
+  "style": "Christmas",
+  "pair": "B0H5WSCZSX"
+ },
+ "B0HDQ7JQB1": {
+  "slug": "halloween-movie-night-gift-basket",
+  "name": "Halloween Movie Night Gift Basket",
+  "line": "Halloween",
+  "cols": [
+   "movie-night",
+   "halloween"
+  ],
+  "order": 4,
+  "short": "A spooky movie night: Halloween snack trays, popcorn bags and a Halloween candy assortment.",
+  "facts": [
+   "2 Halloween movie night snack trays",
+   "3 Halloween popcorn bags",
+   "Halloween treats and candy assortment",
+   "Treats have at least 50 days of shelf life left when they ship"
+  ],
+  "family": "movie",
+  "style": "Halloween",
+  "pair": "B0FS7VQJ38"
+ },
+ "B0FSD3J6S5": {
+  "slug": "movie-night-supplies-36",
+  "name": "Movie Night Supplies, 36 pieces",
+  "line": "Party pack",
+  "cols": [
+   "snack-trays"
+  ],
+  "order": 1,
+  "short": "24 popcorn boxes and 12 movie theater snack trays for a party or a month of movie nights.",
+  "facts": [
+   "24 popcorn boxes, food-grade paper",
+   "12 snack trays, sturdy cardboard",
+   "Tray 5 x 9.5 x 2 in, popcorn box 9.5 x 3.5 in",
+   "Cups not included"
+  ],
+  "family": "trays",
+  "style": "36 pieces",
+  "pair": "B0FY3LP3CC"
+ },
+ "B0FS7X122L": {
+  "slug": "movie-night-supplies-18",
+  "name": "Movie Night Supplies, 18 pieces",
+  "line": "Starter pack",
+  "cols": [
+   "snack-trays"
+  ],
+  "order": 2,
+  "short": "12 popcorn boxes and 6 snack trays with room for candy, popcorn and a drink.",
+  "facts": [
+   "12 popcorn boxes, food-grade paper",
+   "6 snack trays, sturdy cardboard",
+   "Tray 5 x 9.5 x 2 in, popcorn box 9.5 x 3.5 in",
+   "Cups not included"
+  ],
+  "family": "trays",
+  "style": "18 pieces",
+  "pair": "B0FY3LP3CC"
+ },
+ "B0FXGTH19L": {
+  "slug": "christmas-movie-night-supplies-36",
+  "name": "Christmas Movie Night Supplies, 36 pieces",
+  "line": "Christmas",
+  "cols": [
+   "snack-trays",
+   "christmas"
+  ],
+  "order": 3,
+  "short": "24 Christmas popcorn bags and 12 snack trays for a festive movie night or holiday party.",
+  "facts": [
+   "24 Christmas popcorn bags, food-grade paper",
+   "12 snack trays, sturdy cardboard",
+   "Tray 5 x 9.5 x 2 in, popcorn bag 9.5 x 3.5 in",
+   "Cups not included"
+  ],
+  "family": "trays",
+  "style": "Christmas 36",
+  "pair": "B0H5WSCZSX"
+ },
+ "B0FY3LP3CC": {
+  "slug": "christmas-movie-scratch-cards",
+  "name": "Christmas Movie Scratch-Off Cards",
+  "line": "Christmas",
+  "cols": [
+   "scratch-cards",
+   "christmas"
+  ],
+  "order": 1,
+  "short": "36 Christmas movie challenges. Scratch a card, reveal tonight's film.",
+  "facts": [
+   "36 scratch-off cards",
+   "Christmas classics and family favorites",
+   "Gift-ready box",
+   "Fits a stocking"
+  ],
+  "family": "cards",
+  "style": "Christmas cards",
+  "pair": "B0FXGTH19L"
+ },
+ "B0H5WSCZSX": {
+  "slug": "christmas-movie-advent-calendar",
+  "name": "Christmas Movie Advent Calendar",
+  "line": "Christmas",
+  "cols": [
+   "scratch-cards",
+   "christmas"
+  ],
+  "order": 2,
+  "short": "25 days of Christmas films: scratch two cards a day to reveal the movie, with trivia on the back.",
+  "facts": [
+   "50 scratch cards, 2 a day",
+   "Movie trivia on the back of each card",
+   "Advent calendar box",
+   "For kids, teens and adults"
+  ],
+  "family": "cards",
+  "style": "Advent calendar",
+  "pair": "B0FXGTH19L"
+ },
+ "B0FS7VQJ38": {
+  "slug": "horror-movie-scratch-cards",
+  "name": "Horror Movie Bucket List Scratch Cards",
+  "line": "Halloween",
+  "cols": [
+   "scratch-cards",
+   "halloween"
+  ],
+  "order": 3,
+  "short": "36 horror movie scratch-off cards for a scary movie marathon.",
+  "facts": [
+   "36 scratch-off cards",
+   "Horror-poster designs",
+   "Party game for adults and couples",
+   "Fits a Halloween basket"
+  ],
+  "family": "cards",
+  "style": "Horror cards",
+  "pair": "B0HDQ7JQB1"
+ }
+}

@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="phead">
+{{ pic('oa/doorstep', '100vw', '', eager=True, fill=True) }}
+<div class="wrap">
+<p class="crumbs"><a href="{{ u('') }}">Home</a> / Help center</p>
+<h1>How can we help?</h1>
+<p>Every Cheshire Gifts order is placed on Amazon, so Amazon handles payment, delivery, tracking and returns. For anything about the gifts themselves, we are here.</p>
+</div></section>
+<section class="band" style="padding-top:26px"><div class="wrap">
+<div class="quick">
+<a href="https://www.amazon.com/gp/css/order-history" rel="noopener"><svg aria-hidden="true"><use href="#i-truck"/></svg><div><b>Track my order</b><span>Open Your Orders on Amazon to see delivery status and tracking.</span></div></a>
+<a href="https://www.amazon.com/gp/css/order-history" rel="noopener"><svg aria-hidden="true"><use href="#i-return"/></svg><div><b>Return or replace</b><span>Choose the order in Your Orders, then "Return or replace items".</span></div></a>
+<a href="{{ u('contact/') }}"><svg aria-hidden="true"><use href="#i-heart"/></svg><div><b>Ask us a question</b><span>About contents, gifting, bulk or corporate orders.</span></div></a>
+</div>
+</div></section>
+<section class="band wall"><div class="wrap faqs">
+<nav class="toc" aria-label="Help topics">{% for g in groups %}<a href="#{{ g.id }}">{{ g.title }}</a>{% endfor %}</nav>
+<div class="qa">{% for g in groups %}<h2 id="{{ g.id }}">{{ g.title }}</h2>{% for q in g['items'] %}<details><summary>{{ q[0] }}</summary><div>{{ q[1]|safe }}</div></details>{% endfor %}{% endfor %}
+<div class="helpcta"><div><h2>Still need help?</h2><p>Write to us and a member of our team will get back to you by email.</p></div><a class="btn light" href="{{ u('contact/') }}">Contact us</a></div>
+</div></div></section>
+{% endblock %}

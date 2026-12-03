@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap"><p class="crumbs"><a href="{{ u('') }}">Home</a> / Policies</p></div>
+<section class="band" style="padding-top:12px"><div class="wrap">
+<h1>Policies</h1>
+<p class="lead">Every order is placed, shipped and supported by Amazon. These pages explain how that works, and how we handle your information on this site.</p>
+<div class="quick" style="margin-top:24px">{% for x in policies %}<a href="{{ u(x.slug ~ '/') }}"><svg aria-hidden="true"><use href="#i-box"/></svg><div><b>{{ x.title }}</b><span>{{ x.description }}</span></div></a>{% endfor %}</div>
+</div></section>
+{% endblock %}

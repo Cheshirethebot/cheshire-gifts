@@ -1,0 +1,21 @@
+[
+ {"id":"ordering","title":"Ordering","items":[
+  ["How do I order?","<p>Press <b>Buy on Amazon</b> on any product. It opens the product on Amazon, where you add it to your cart and pay with your Amazon account.</p>"],
+  ["Is the price on this site the price I pay?","<p>We copy prices from Amazon every hour. If they ever differ, the price at Amazon checkout is the one that applies.</p>"],
+  ["Can I send a gift straight to someone else?","<p>Yes. At Amazon checkout, choose or add the recipient's address. Our sets arrive gift-ready in a designer box or handmade jute bag.</p>"],
+  ["Do you take bulk or corporate orders?","<p>Yes, for teams, clients and events. <a href=\"{{contact}}\">Send us a message</a> with the gift, quantity and date you need them by.</p>"]]},
+ {"id":"delivery","title":"Delivery and tracking","items":[
+  ["Who ships my order?","<p>Amazon packs and ships every order from its own warehouses.</p>"],
+  ["How do I track my order?","<p>Open <a href=\"https://www.amazon.com/gp/css/order-history\" rel=\"noopener\">Your Orders</a> on Amazon. Delivery dates and tracking are shown there for every order.</p>"],
+  ["Will it arrive in time for the holiday?","<p>Amazon shows the expected delivery date at checkout, before you pay. Order early in December for Christmas.</p>"],
+  ["Do you ship outside the US?","<p>Our gifts are sold on Amazon.com for delivery in the United States.</p>"]]},
+ {"id":"returns","title":"Returns and problems","items":[
+  ["How do I return a gift?","<p>Returns and refunds follow Amazon's return policy for the product. Go to <a href=\"https://www.amazon.com/gp/css/order-history\" rel=\"noopener\">Your Orders</a>, choose the order and select <b>Return or replace items</b>.</p>"],
+  ["My gift arrived damaged or something is missing","<p>Report it from the order in Your Orders on Amazon so it can be replaced or refunded. Please also <a href=\"{{contact}}\">tell us</a>: we want to know, so we can fix it for the next customer.</p>"],
+  ["I received a gift and want to return it","<p>Amazon lets gift recipients return items with the order details from the gift receipt. If you do not have one, ask the sender or <a href=\"{{contact}}\">contact us</a>.</p>"]]},
+ {"id":"products","title":"Our gifts","items":[
+  ["How fresh are the snacks?","<p>Each product page states the minimum shelf life left when it ships, for example at least 9 days for the jerky baskets and at least 5 days for the movie night candy.</p>"],
+  ["Where can I see ingredients and allergens?","<p>Our baskets use well-known snack brands, each in its own labelled pack. The ingredients and allergen information are printed on every pack. The Amazon listing shows the product photos and details. If you have an allergy question before ordering, <a href=\"{{contact}}\">ask us</a>.</p>"],
+  ["What comes in the jute bag?","<p>Our jerky baskets come in a handmade designer jute gift bag, so there is nothing to wrap.</p>"],
+  ["Are cups included with the snack trays?","<p>No. The trays have a holder for a cup, but cups are not included.</p>"]]}
+]

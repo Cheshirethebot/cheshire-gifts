@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block main %}
+{% set f = posts[0] %}
+<div class="wrap"><p class="crumbs"><a href="{{ u('') }}">Home</a> / Blog</p></div>
+<section class="band" style="padding-top:14px"><div class="wrap">
+<h1>The Cheshire Gifts blog</h1>
+<p class="lead">Gift ideas for the men in your life, Christmas traditions and movie night tips, from an American small business that makes gifts for a living.</p>
+<nav class="chips" aria-label="Topics" style="margin:18px 0 26px">{% for c in cats %}<a href="#{{ c|lower|replace(' ', '-') }}">{{ c }}</a>{% endfor %}<a href="{{ site.domain }}/blog/feed.xml">RSS feed</a></nav>
+<a class="feat" href="{{ u('blog/' ~ f.slug ~ '/') }}">{{ pic(f.img, '(max-width:980px) 100vw, 700px', '') }}<div><span class="cat">{{ f.category }} · {{ f.minutes }} min read</span><h2>{{ f.title }}</h2><p>{{ f.description }}</p><span class="btn">Read the post</span></div></a>
+</div></section>
+{% for c in cats %}
+<section class="band{% if loop.index is odd %} wall{% endif %}" id="{{ c|lower|replace(' ', '-') }}"><div class="wrap">
+<div class="head"><h2>{{ c }}</h2></div>
+<div class="guides">{% for x in posts if x.category == c %}<a class="gcard" href="{{ u('blog/' ~ x.slug ~ '/') }}">{{ pic(x.img, '(max-width:980px) 100vw, 400px', '') }}<div><span class="cat">{{ x.minutes }} min read</span><h3>{{ x.title }}</h3><span>{{ x.description }}</span></div></a>{% endfor %}</div>
+</div></section>
+{% endfor %}
+{% endblock %}

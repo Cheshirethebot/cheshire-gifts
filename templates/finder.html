@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% from "_card.html" import card with context %}
+{% block main %}
+<section class="phead">
+{{ pic('oa/doorstep', '100vw', '', eager=True, fill=True) }}
+<div class="wrap">
+<p class="crumbs"><a href="{{ u('') }}">Home</a> / Gift finder</p>
+<h1>Find the right gift in three taps</h1>
+<p>Pick who it is for, the occasion and your budget. We will show you up to three gifts that fit.</p>
+</div></section>
+<section class="band"><div class="wrap">
+<form class="finder" id="finder" data-base="{{ r }}" data-img="{{ r }}img/" data-idx="{{ 'index.html' if preview else '' }}">
+<fieldset><legend>1. Who is it for?</legend><div class="opts">
+{% for x in [('','Anyone'),('Dad','Dad'),('Husband','Husband'),('Boyfriend','Boyfriend'),('Brother','Brother'),('Grandpa','Grandpa'),('Family','The family'),('Couple','A couple'),('Kids','Kids'),('Friends','Friends'),('College student','College student')] %}<label><input type="radio" name="who" value="{{ x[0] }}"{% if not x[0] %} checked{% endif %}><span>{{ x[1] }}</span></label>{% endfor %}
+</div></fieldset>
+<fieldset><legend>2. What is the occasion?</legend><div class="opts">
+{% for x in [('','Any occasion'),('Birthday','Birthday'),('Christmas','Christmas'),('Anniversary','Anniversary'),("Father's Day","Father's Day"),('Date night','Date night'),('Halloween','Halloween'),('Just because','Just because')] %}<label><input type="radio" name="occ" value="{{ x[0] }}"{% if not x[0] %} checked{% endif %}><span>{{ x[1] }}</span></label>{% endfor %}
+</div></fieldset>
+<fieldset><legend>3. Your budget</legend><div class="opts">
+{% for x in [(0,'Any budget'),(20,'Under $20'),(40,'Under $40'),(50,'Under $50')] %}<label><input type="radio" name="max" value="{{ x[0] }}"{% if not x[0] %} checked{% endif %}><span>{{ x[1] }}</span></label>{% endfor %}
+</div></fieldset>
+<p><button class="btn" type="submit">Show my gifts</button></p>
+</form>
+</div></section>
+<section class="band wall" hidden aria-live="polite"><div class="wrap"><h2>Our picks for you</h2><div class="grid" id="picks"></div></div></section>
+<script type="application/json" id="finder-data">{{ finder|tojson }}</script>
+{% endblock %}

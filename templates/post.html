@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% from "_card.html" import card with context %}
+{% block head %}{{ preload(g.img, '100vw') }}{% endblock %}
+{% block main %}
+<article>
+<header class="phead post-head">
+{{ pic(g.img, '100vw', g.img_alt, eager=True, fill=True) }}
+<div class="wrap">
+<p class="crumbs"><a href="{{ u('') }}">Home</a> / <a href="{{ u('blog/') }}">Blog</a> / {{ g.category }}</p>
+<h1>{{ g.title }}</h1>
+<p class="meta-line"><span class="badge">{{ g.category }}</span> <time datetime="{{ g.date }}">{{ g.date|fdate }}</time> · {{ g.minutes }} min read · By the Cheshire Gifts team</p>
+</div></header>
+<div class="band"><div class="wrap postgrid">
+<div class="article">
+{{ body }}
+{% if g.faq %}<section class="post-faq"><h2 id="faq">Questions people ask</h2>{% for q, a in g.faq %}<details><summary>{{ q }}</summary><div><p>{{ a }}</p></div></details>{% endfor %}</section>{% endif %}
+<aside class="author"><img src="{{ r }}favicon.svg" alt="" width="56" height="56"><div><b>The Cheshire Gifts team</b><p>We are a small American business making jerky gift baskets, movie night sets and movie scratch cards since 2020. <a href="{{ u('about/') }}">About us</a></p></div></aside>
+</div>
+<aside class="side">
+{% if toc|length > 2 %}<nav class="ptoc" aria-label="In this post"><b>In this post</b><ol>{% for t in toc %}<li><a href="#s{{ loop.index }}">{{ t|striptags }}</a></li>{% endfor %}{% if g.faq %}<li><a href="#faq">Questions people ask</a></li>{% endif %}</ol></nav>{% endif %}
+<div class="sidecta"><b>Not sure what to get?</b><p>Three quick questions, up to three gift ideas.</p><a class="btn" href="{{ u('gift-finder/') }}">Gift finder</a></div>
+</aside>
+</div></div>
+</article>
+{% if items %}<section class="band wall"><div class="wrap"><div class="head"><h2>Gifts from this post</h2></div>
+<div class="grid">{% for p in items %}{{ card(p, 'blog-' ~ g.slug, '(max-width:640px) 46vw, (max-width:980px) 33vw, 280px') }}{% endfor %}</div></div></section>{% endif %}
+<section class="band"><div class="wrap"><div class="head"><h2>Keep reading</h2><a href="{{ u('blog/') }}">All posts</a></div>
+<div class="guides">{% for x in related %}<a class="gcard" href="{{ u('blog/' ~ x.slug ~ '/') }}">{{ pic(x.img, '(max-width:980px) 100vw, 400px', '') }}<div><span class="cat">{{ x.category }}</span><h3>{{ x.short }}</h3><span>{{ x.description }}</span></div></a>{% endfor %}</div>
+</div></section>
+{% endblock %}

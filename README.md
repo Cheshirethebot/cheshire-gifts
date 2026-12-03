@@ -1,0 +1,17 @@
+# cheshire.gifts
+
+Static brand site for **Cheshire Gifts** (CK Ventures LLC). Every Buy button opens the Amazon listing; there is no checkout here.
+
+| Folder | What it is |
+|---|---|
+| `build.py` | Generator (Python 3 + Jinja2 + Markdown). `python build.py` writes `public/` (clean URLs, sitemap, robots, RSS); `--preview` writes relative links for file previews |
+| `data/` | Site settings, collections, products (catalog sync), product copy, landing pages, help, policies, `blog/*.md` posts, `blog_plan.json` queue |
+| `templates/`, `static/` | Pages, CSS, JS, self-hosted fonts |
+| `tools/images.py` | Makes AVIF + WebP in 3 widths from `assets/` into `img/` (originals of product and OpenArt images live on Google Drive) |
+| `img/` | Web images used by the pages (generated, committed) |
+| `deploy/Caddyfile.snippet` | Server block for go-live (cheshire.gifts; www and cheshire-gifts.com redirect) |
+| `docs/` | Monthly review checklist, weekly blog procedure |
+
+Setup: `pip install jinja2 markdown pillow` then `python tools/images.py && python build.py`.
+
+Rules: no secrets in this repo, ever (keys live as encrypted n8n credentials). No paid or rebated review texts; ratings only from Amazon, and only 4.4 and up. Rank badge only when a product is #1 in its Amazon category.

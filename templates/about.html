@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap"><p class="crumbs"><a href="{{ u('') }}">Home</a> / About us</p></div>
+<section class="band" style="padding-top:16px"><div class="wrap story">
+{{ pic('brand/story-cat', '(max-width:980px) 80vw, 380px', 'The Cheshire cat with a Cheshire Gifts box', eager=True) }}
+<div>
+<span class="badge">Family-owned since 2020</span>
+<h1 style="margin-top:12px">Gifts full of wonder, from our family to yours</h1>
+<p class="lead">Cheshire Gifts is a small, family-owned American business. We started in 2020 with a simple idea: a gift should make someone grin the moment they open it, and it shouldn't take an afternoon of shopping to find one.</p>
+<p>Six years on, we are still a family business. We choose what goes into every set, design our own boxes, jute bags, snack trays and scratch cards, and only send out what we would be happy to receive ourselves.</p>
+</div></div></section>
+
+<section class="band wall"><div class="wrap">
+<h2>Six years of gifts</h2>
+<ol class="timeline">
+<li><b>2020</b>Our family starts Cheshire Gifts as a small online gift shop on Amazon.</li>
+<li><b>Jerky</b>The jerky gift basket in a handmade jute bag becomes our signature gift for men.</li>
+<li><b>Movie night</b>Snack trays, popcorn bags and theater candy turn a night in into a family event.</li>
+<li><b>2026</b>Scratch-off movie cards, a movie advent calendar, and gifts for every holiday of the year.</li>
+</ol>
+<p class="note" style="margin-top:14px">Draft milestones: please confirm or correct the years and order before launch.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+<div class="feature">
+{{ pic('oa/hero-parlour', '(max-width:980px) 100vw, 620px', 'A harlequin gift box with a bow in a teal parlour with roses') }}
+<div class="txt"><h2>Celebrations made easy</h2><p>Every set arrives ready to give: a designer box or a handmade jute bag, no wrapping needed. Order on Amazon, and Amazon delivers it to your door or theirs.</p><p style="margin:6px 0 0"><a class="btn light" href="{{ u('all/') }}">Shop all gifts</a></p></div></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2>What we make</h2>
+<div class="cats">
+<a href="{{ u('jerky-gifts/') }}">{{ pic('brand/cat-jerky', '190px', '') }}<b>Jerky gift baskets</b><span>A variety of flavors for every man</span></a>
+<a href="{{ u('movie-night/') }}">{{ pic('brand/cat-movie', '190px', '') }}<b>Movie night gift sets</b><span>A ready-to-give treat for movie lovers</span></a>
+<a href="{{ u('snack-trays/') }}">{{ pic('brand/cat-trays', '190px', '') }}<b>Snack trays and popcorn</b><span>For family nights and parties</span></a>
+<a href="{{ u('scratch-cards/') }}">{{ pic('brand/cat-scratch', '190px', '') }}<b>Movie scratch cards</b><span>Find your next movie night favorite</span></a>
+</div></div></section>
+
+<section class="band wall"><div class="wrap">
+<h2>What we care about</h2>
+<div class="values">
+<div><svg aria-hidden="true"><use href="#i-home"/></svg><h3>Family-run</h3><p>A small family team behind every gift, not a faceless warehouse brand. Write to us any time.</p></div>
+<div><svg aria-hidden="true"><use href="#i-heart"/></svg><h3>Made to be given</h3><p>We design the packaging ourselves, so every gift looks like you spent an afternoon on it.</p></div>
+<div><svg aria-hidden="true"><use href="#i-star"/></svg><h3>Honest quality</h3><p>Well-known snack brands, fresh stock and clear contents. Our Amazon ratings are there for anyone to read.</p></div>
+</div>
+<p style="margin-top:26px"><a class="btn" href="{{ u('contact/') }}">Say hello</a></p>
+</div></section>
+{% endblock %}

@@ -1,0 +1,11 @@
+{% macro card(p, where='grid', sizes='(max-width:640px) 72vw, (max-width:980px) 33vw, 280px') %}
+<article class="card">
+{% if p.rank and p.rank.rank == 1 %}<span class="flag">#{{ p.rank.rank }} on Amazon</span>{% endif %}
+<a class="ph" href="{{ u('p/' ~ p.slug ~ '/') }}" tabindex="-1" aria-hidden="true">{{ pic('p/' ~ p.asin ~ '-0', sizes, '', fill=True) }}</a>
+<div class="bd">
+<span class="ln">{{ p.line }}</span>
+<h3><a href="{{ u('p/' ~ p.slug ~ '/') }}">{{ p.name }}</a></h3>
+<div class="meta"><span class="price">${{ "%.2f"|format(p.price) }}</span>{% if p.rating %}<span class="stars"><b aria-hidden="true">★</b> {{ p.rating }} <span class="vh">out of 5 stars,</span> ({{ "{:,}".format(p.rating_count) }}<span class="vh"> ratings</span>)</span>{% endif %}</div>
+{% if p.in_stock %}<a class="btn" href="{{ p.buy }}" rel="noopener" data-buy="{{ p.asin }}" data-where="{{ where }}" aria-label="Buy {{ p.name }} on Amazon">Buy on Amazon</a>{% else %}<a class="btn ghost" href="{{ p.buy }}" rel="noopener" data-buy="{{ p.asin }}" data-where="{{ where }}">See on Amazon</a>{% endif %}
+</div></article>
+{% endmacro %}

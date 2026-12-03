@@ -1,0 +1,136 @@
+{
+ "synced_at": "2026-12-03T12:45:00Z",
+ "source": "SP-API account CG (sample written by hand for the preview)",
+ "products": [
+  {
+   "asin": "B0FS7WW34H",
+   "amazon_title": "Jerky Gift Baskets For Men - Birthday Gifts For Men Who Have Everything",
+   "price": 39.95,
+   "in_stock": true,
+   "stock": 2849,
+   "images": 4,
+   "rating": 4.5,
+   "rating_count": 920
+  },
+  {
+   "asin": "B0FXGJ581C",
+   "amazon_title": "Jerky Christmas Gift Baskets - Christmas Food Gifts for Men & Boyfriend",
+   "price": 39.95,
+   "in_stock": true,
+   "stock": 1067,
+   "images": 4,
+   "rating": 4.5,
+   "rating_count": 920
+  },
+  {
+   "asin": "B0FS7WY5Z4",
+   "amazon_title": "Beef Jerky & Nuts Gift Baskets - Birthday Gifts For Men Who Have Everything",
+   "price": 44.95,
+   "in_stock": true,
+   "stock": 292,
+   "images": 4,
+   "rating": 4.5,
+   "rating_count": 920
+  },
+  {
+   "asin": "B0FVG3TQQ7",
+   "amazon_title": "Movie Night Gift Basket - Movie Night Supplies, Candy & Popcorn Gift Set",
+   "price": 37.95,
+   "in_stock": true,
+   "stock": 598,
+   "images": 4,
+   "rating": 4.6,
+   "rating_count": 189
+  },
+  {
+   "asin": "B0FXXZKL6B",
+   "amazon_title": "Movie Night Gift Basket - Movie Night Supplies, Candy & Popcorn Gift Set",
+   "price": 39.95,
+   "in_stock": true,
+   "stock": 1221,
+   "images": 4,
+   "rating": 4.6,
+   "rating_count": 189
+  },
+  {
+   "asin": "B0FXGL6K23",
+   "amazon_title": "Movie Night Christmas Gift Baskets for Families - Christmas Popcorn Gifts",
+   "price": 39.99,
+   "in_stock": true,
+   "stock": 924,
+   "images": 4,
+   "rating": 4.6,
+   "rating_count": 189
+  },
+  {
+   "asin": "B0HDQ7JQB1",
+   "amazon_title": "Movie Night Halloween Gifts Basket - Candy Gifts With Movie Snack Trays",
+   "price": 29.95,
+   "in_stock": true,
+   "stock": 76,
+   "images": 4,
+   "rating": 4.6,
+   "rating_count": 189
+  },
+  {
+   "asin": "B0FSD3J6S5",
+   "amazon_title": "Movie Night Supplies 36 Pcs - 24 Popcorn Bags & 12 Movie Night Snack Trays",
+   "price": 16.95,
+   "in_stock": true,
+   "stock": 411,
+   "images": 4,
+   "rating": 4.4,
+   "rating_count": 155
+  },
+  {
+   "asin": "B0FXGTH19L",
+   "amazon_title": "Movie Night Christmas Party Supplies (36ps) - Christmas Movie Snack Trays",
+   "price": 16.99,
+   "in_stock": true,
+   "stock": 476,
+   "images": 4,
+   "rating": 4.4,
+   "rating_count": 155
+  },
+  {
+   "asin": "B0FS7X122L",
+   "amazon_title": "Movie Night Supplies 18 Pcs - 12 Popcorn Bags & 6 Movie Night Snack Trays",
+   "price": 9.99,
+   "in_stock": true,
+   "stock": 285,
+   "images": 4,
+   "rating": 4.4,
+   "rating_count": 155
+  },
+  {
+   "asin": "B0FY3LP3CC",
+   "amazon_title": "Christmas Movie Scratch-Off Cards \u2013 36 Fun Challenges for Movie Lovers",
+   "price": 9.99,
+   "in_stock": true,
+   "stock": 335,
+   "images": 4,
+   "rating": 4.3,
+   "rating_count": 32
+  },
+  {
+   "asin": "B0H5WSCZSX",
+   "amazon_title": "Christmas Advent Calendar 2026 | 25 Days Movie Night Christmas Countdown",
+   "price": 7.95,
+   "in_stock": true,
+   "stock": 324,
+   "images": 4,
+   "rating": 4.3,
+   "rating_count": 32
+  },
+  {
+   "asin": "B0FS7VQJ38",
+   "amazon_title": "Horror Movie Bucket List \u2013 36 Halloween Horror Movie Scratch off Cards",
+   "price": 7.95,
+   "in_stock": true,
+   "stock": 122,
+   "images": 4,
+   "rating": null,
+   "rating_count": null
+  }
+ ]
+}

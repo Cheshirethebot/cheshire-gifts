@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% from "_card.html" import card with context %}
+{% block head %}{{ preload(c.img, '100vw') }}{% endblock %}
+{% block main %}
+<section class="phead">
+{{ pic(c.img, '100vw', '', eager=True, fill=True) }}
+<div class="wrap">
+<p class="crumbs"><a href="{{ u('') }}">Home</a> / {{ c.title }}</p>
+<h1>{{ c.seo_title }}</h1>
+<p>{{ c.intro }}</p>
+</div></section>
+<section class="band" style="padding-top:22px"><div class="wrap">
+<nav class="chips" aria-label="Collections" style="margin-bottom:24px">{% for x in allcols %}<a href="{{ u(x.slug ~ '/') }}"{% if x.slug == c.slug %} aria-current="page"{% endif %}>{{ x.title }}</a>{% endfor %}</nav>
+{% if items %}
+<p class="note" style="margin-bottom:14px">{{ items|length }} gift{{ 's' if items|length != 1 }}. Click a gift for photos and details, or buy it straight on Amazon.</p>
+<div class="grid">{% for p in items %}{{ card(p, 'collection-' ~ c.slug, '(max-width:640px) 46vw, (max-width:980px) 33vw, 280px') }}{% endfor %}</div>
+{% else %}
+<div class="empty"><h2>{{ c.title }} gifts are on their way</h2><p>Our {{ c.title }} range is not in stock right now. These are loved all year round:</p></div>
+<div class="grid" style="margin-top:22px">{% for p in evergreen %}{{ card(p, 'collection-empty', '(max-width:640px) 46vw, (max-width:980px) 33vw, 280px') }}{% endfor %}</div>
+{% endif %}
+</div></section>
+{% if c.slug in ['christmas', 'movie-night', 'snack-trays', 'scratch-cards'] %}
+<section class="band wall"><div class="wrap"><div class="head"><h2>Ideas to go with it</h2></div>
+<div class="guides">{% for g in latest %}<a class="gcard" href="{{ u('blog/' ~ g.slug ~ '/') }}">{{ pic(g.img, '(max-width:980px) 100vw, 400px', '') }}<div><h3>{{ g.short }}</h3><span>{{ g.description }}</span></div></a>{% endfor %}</div></div></section>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,9 @@
+public/
+out/
+__pycache__/
+*.pyc
+assets/p/
+assets/oa/
+assets/brand/*.png
+!assets/brand/logo.png
+.DS_Store

@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap"><p class="crumbs"><a href="{{ u('') }}">Home</a> / {% if policy %}<a href="{{ u('policies/') }}">Policies</a> / {% endif %}{{ title }}</p></div>
+<section class="band" style="padding-top:12px"><div class="wrap prose">
+<h1>{{ title }}</h1>
+{{ body }}
+</div></section>
+{% endblock %}

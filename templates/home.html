@@ -1,0 +1,110 @@
+{% extends "base.html" %}
+{% from "_card.html" import card with context %}
+{% block head %}{{ preload(season.img, '100vw') }}{% endblock %}
+{% block main %}
+<section class="hero">
+{{ pic(season.img, '100vw', '', eager=True, fill=True) }}
+<div class="wrap"><div class="copy">
+<span class="eyebrow">♦ {{ season.eyebrow }}</span>
+<h1>Gifts that make them <em>grin</em></h1>
+<p class="sub">Jerky gift baskets, movie night sets and scratch-off movie cards, from an American small business. Ordered and delivered through Amazon.</p>
+<div class="ctas"><a class="btn" href="{{ u(season.collection ~ '/') }}">{{ season.cta }}</a><a class="btn ghost" href="{{ u('gift-finder/') }}">Help me choose</a></div>
+<ul class="facts2">
+<li><svg aria-hidden="true"><use href="#i-gift"/></svg><span><b>Gift-ready</b> designer box or jute bag</span></li>
+<li><svg aria-hidden="true"><use href="#i-truck"/></svg><span><b>Delivered by Amazon</b> to you or to them</span></li>
+</ul>
+</div></div>
+</section>
+
+<div class="strip"><ul class="wrap">
+<li><svg aria-hidden="true"><use href="#i-home"/></svg>US small business since 2020</li>
+<li><svg aria-hidden="true"><use href="#i-gift"/></svg>No wrapping needed</li>
+<li><svg aria-hidden="true"><use href="#i-truck"/></svg>Shipped by Amazon</li>
+<li><svg aria-hidden="true"><use href="#i-return"/></svg>Returns through Amazon</li>
+</ul></div>
+
+<section class="band"><div class="wrap">
+<div class="head"><h2>What are you looking for?</h2></div>
+<div class="cats">
+<a href="{{ u('jerky-gifts/') }}">{{ pic('brand/cat-jerky', '190px', '') }}<b>Jerky gift baskets</b><span>For the man who has everything</span></a>
+<a href="{{ u('movie-night/') }}">{{ pic('brand/cat-movie', '190px', '') }}<b>Movie night gift sets</b><span>A night in, all in one box</span></a>
+<a href="{{ u('snack-trays/') }}">{{ pic('brand/cat-trays', '190px', '') }}<b>Snack trays and popcorn</b><span>For family nights and parties</span></a>
+<a href="{{ u('scratch-cards/') }}">{{ pic('brand/cat-scratch', '190px', '') }}<b>Movie scratch cards</b><span>Scratch to pick tonight's film</span></a>
+</div>
+<div class="head" style="margin:34px 0 14px"><h2 style="font-size:26px">Who is it for?</h2></div>
+<div class="who">{% for lp in nav_landing %}<a href="{{ u(lp.slug ~ '/') }}">{{ pic(lp.img, '44px', '') }}{{ lp.short }}</a>{% endfor %}</div>
+</div></section>
+
+<section class="band wall"><div class="wrap">
+<div class="head"><div><h2>{{ season.label }}</h2><p>Our most-given gifts right now.</p></div><a href="{{ u(season.collection ~ '/') }}">See all</a></div>
+<div class="grid rail" tabindex="0" aria-label="{{ season.label }}">{% for p in feat %}{{ card(p, 'home-season') }}{% endfor %}</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<div class="head"><h2>Shop gifts by occasion</h2><a href="{{ u('all/') }}">All gifts</a></div>
+<div class="occ">
+<a href="{{ u('christmas/') }}">{{ pic('oa/christmas', '(max-width:980px) 50vw, 300px', '') }}<b>Christmas<small>Baskets, advent and movie nights</small></b></a>
+<a href="{{ u('birthday-gifts-for-men/') }}">{{ pic('oa/birthday', '(max-width:980px) 50vw, 300px', '') }}<b>His birthday<small>Gift-ready, no wrapping</small></b></a>
+<a href="{{ u('anniversary-gifts-for-him/') }}">{{ pic('oa/anniversary', '(max-width:980px) 50vw, 300px', '') }}<b>Anniversary<small>A night in for two</small></b></a>
+<a href="{{ u('valentines/') }}">{{ pic('oa/valentines', '(max-width:980px) 50vw, 300px', '') }}<b>Valentine's Day<small>Date night, sorted</small></b></a>
+<a href="{{ u('fathers-day/') }}">{{ pic('oa/fathers-day', '(max-width:980px) 50vw, 300px', '') }}<b>Father's Day<small>Jerky for the greatest man</small></b></a>
+<a href="{{ u('easter/') }}">{{ pic('oa/easter', '(max-width:980px) 50vw, 300px', '') }}<b>Easter<small>A basket for the grown-ups</small></b></a>
+<a href="{{ u('halloween/') }}">{{ pic('oa/halloween', '(max-width:980px) 50vw, 300px', '') }}<b>Halloween<small>Boo baskets and scary movies</small></b></a>
+<a href="{{ u('family-gifts/') }}">{{ pic('oa/family-movie-night', '(max-width:980px) 50vw, 300px', '') }}<b>Family night<small>Gifts you share</small></b></a>
+</div>
+</div></section>
+
+{% set jg = cols['jerky-gifts'] %}
+<section class="band" style="padding-top:0"><div class="wrap">
+<div class="feature">
+{{ pic('oa/jerky-flatlay', '(max-width:980px) 100vw, 620px', 'Beef jerky, meat sticks and a jute gift bag on a wooden board') }}
+<div class="txt">
+<span class="eyebrow">♦ Our signature gift</span>
+<h2>The jerky gift basket</h2>
+<p>A big, mixed haul of jerky sticks, beef bars and jerky packs from well-known brands, in a handmade jute bag. The gift for the man who says he wants nothing.</p>
+<div class="proof">
+{% if jg and jg[0].rank and jg[0].rank.rank == 1 %}<div><b>#{{ jg[0].rank.rank }}</b>in {{ jg[0].rank.title }} on Amazon</div>{% endif %}
+<div><b>{{ jg|length }}</b>jerky baskets to choose from</div>{% if not (jg and jg[0].rank and jg[0].rank.rank == 1) %}<div><b>2020</b>making gifts since</div>{% endif %}
+<div><b>0</b>wrapping needed</div>
+</div>
+<p style="margin:22px 0 0"><a class="btn light" href="{{ u('jerky-gifts/') }}">Shop jerky gifts</a></p>
+</div></div>
+<div class="grid rail" style="margin-top:22px" tabindex="0" aria-label="Jerky gifts">{% for p in jg[:4] %}{{ card(p, 'home-jerky') }}{% endfor %}</div>
+</div></section>
+
+<section class="band wall"><div class="wrap">
+<div class="feature rev light">
+{{ pic('oa/family-movie-night', '(max-width:980px) 100vw, 620px', 'A family on the sofa with popcorn and snack trays, watching a film') }}
+<div class="txt">
+<span class="eyebrow" style="color:var(--teal);background:#fff">♦ Family movie night</span>
+<h2>A night in, all in one box</h2>
+<p>Snack trays with a spot for everything, retro popcorn bags and a box of theater candy. Put on a film and the night takes care of itself.</p>
+<p style="margin:8px 0 0"><a class="btn" href="{{ u('movie-night/') }}">Shop movie night</a> <a href="{{ u('blog/family-movie-night-ideas/') }}" style="margin-left:14px;font-weight:600">Movie night ideas</a></p>
+</div></div>
+<div class="grid rail" style="margin-top:22px" tabindex="0" aria-label="Movie night">{% for p in movie_home %}{{ card(p, 'home-movie') }}{% endfor %}</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<div class="feature">
+{{ pic('oa/scratch-card', '(max-width:980px) 100vw, 620px', 'Hands scratching a movie scratch-off card on the sofa, with popcorn') }}
+<div class="txt">
+<h2>Not sure what to get?</h2>
+<p>Tell us who it is for, the occasion and your budget, and we will suggest three gifts.</p>
+<p style="margin:8px 0 0"><a class="btn light" href="{{ u('gift-finder/') }}">Open the gift finder</a></p>
+</div></div>
+</div></section>
+
+<section class="band wall"><div class="wrap">
+<div class="head"><h2>From the blog</h2><a href="{{ u('blog/') }}">All posts</a></div>
+<div class="guides">{% for g in latest %}<a class="gcard" href="{{ u('blog/' ~ g.slug ~ '/') }}">{{ pic(g.img, '(max-width:980px) 100vw, 400px', '') }}<div><h3>{{ g.short }}</h3><span>{{ g.description }}</span></div></a>{% endfor %}</div>
+</div></section>
+
+<section class="band"><div class="wrap story">
+{{ pic('brand/story-cat', '(max-width:980px) 80vw, 380px', 'The Cheshire cat with a Cheshire Gifts box') }}
+<div>
+<span class="badge">US small business since 2020</span>
+<h2 style="margin-top:12px">An American small business since 2020</h2>
+<p class="lead">We are a small American business. We choose what goes into every set, design our own boxes, bags, trays and scratch cards, and only send out what we would be happy to receive.</p>
+<a class="btn ghost" href="{{ u('about/') }}">Our story</a>
+</div></div></section>
+{% endblock %}

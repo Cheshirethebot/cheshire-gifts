@@ -13,8 +13,8 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup
 
 ROOT = Path(__file__).parent
-OUT = ROOT / "public"
 PREVIEW = "--preview" in sys.argv
+OUT = ROOT / ("public-preview" if PREVIEW else "public")  # public/ is what the server publishes
 TODAY = datetime.date.fromisoformat(next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--date=")), datetime.date.today().isoformat()))
 
 def load(name):

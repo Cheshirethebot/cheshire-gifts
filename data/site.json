@@ -5,8 +5,8 @@
  "email": "solutions@cheshire-gifts.com",
  "amazon_store": "https://www.amazon.com/s?k=Cheshire+Gifts",
  "amazon_link": "https://www.amazon.com/dp/{asin}?{tag}",
- "contact_webhook": "",
- "noindex": true,
+ "contact_webhook": "https://n8n.thelogivault.com/webhook/cheshire-gifts/contact",
+ "noindex": false,
  "nav": [
   {
    "title": "Jerky gifts",

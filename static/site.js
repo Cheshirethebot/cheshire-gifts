@@ -71,11 +71,13 @@ if (F) {
 const cf = document.querySelector('form.contact');
 if (cf) {
   const m = document.getElementById('msg');
+  const ct = document.getElementById('c-t'), cp = document.getElementById('c-page');
+  if (ct) ct.value = Date.now(); if (cp) cp.value = location.pathname;
   cf.addEventListener('submit', async e => {
     e.preventDefault();
     const url = cf.dataset.endpoint;
     if (!url) { m.textContent = 'Preview only: the form will send to our inbox once the site is live.'; m.hidden = false; return; }
-    try { const r = await fetch(url, {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify(Object.fromEntries(new FormData(cf)))}); m.textContent = r.ok ? 'Thank you. We will reply by email.' : 'Sorry, that did not send. Please email us instead.'; }
+    try { const r = await fetch(url, {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify(Object.fromEntries(new FormData(cf)))}); if (r.ok) cf.reset(); m.textContent = r.ok ? 'Thanks! Your message is on its way, and we will reply by email.' : 'Sorry, that did not send. Please email us instead.'; }
     catch (x) { m.textContent = 'Sorry, that did not send. Please email us instead.'; }
     m.hidden = false;
   });

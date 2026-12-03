@@ -1,8 +1,8 @@
-{"title": "Stocking stuffers for adults: 20 small gifts grown-ups love", "description": "Stocking stuffer ideas for adults: snacks, games, cozy things and useful small gifts for him, for her and for couples.", "date": "2026-12-03", "img": "blog/stocking-stuffers", "img_alt": "Teal and coral knitted Christmas stockings filled with small gifts on a mantel", "category": "Christmas", "keyword": "stocking stuffers for adults", "products": ["B0FY3LP3CC", "B0H5WSCZSX", "B0FS7VQJ38"], "faq": [["How much should I spend on stocking stuffers for adults?", "Many families keep each item under $10 to $15 and fill a stocking with four to six small things."], ["What do you put in an adult's stocking?", "Mix one treat, one useful item, one cozy item and one thing to do, like a game or a set of movie scratch cards."], ["Are food stocking stuffers a good idea?", "Yes. Snacks get used up, so they never add clutter. Choose sealed, shelf-stable treats."]], "order": 98}
+{"title": "20 stocking stuffers for adults that won't end up in a drawer", "description": "Stocking stuffer ideas for adults: snacks, games, cozy things and useful small gifts for him, for her and for couples.", "date": "2026-12-03", "img": "blog/stocking-stuffers", "img_alt": "Teal and coral knitted Christmas stockings filled with small gifts on a mantel", "category": "Christmas", "keyword": "stocking stuffers for adults", "products": ["B0FY3LP3CC", "B0H5WSCZSX", "B0FS7VQJ38"], "faq": [["How much should I spend on stocking stuffers for adults?", "Many families keep each item under $10 to $15 and fill a stocking with four to six small things."], ["What do you put in an adult's stocking?", "Mix one treat, one useful item, one cozy item and one thing to do, like a game or a set of movie scratch cards."], ["Are food stocking stuffers a good idea?", "Yes. Snacks get used up, so they never add clutter. Choose sealed, shelf-stable treats."]], "order": 98}
 ---
-Kids' stockings are easy: chocolate coins and a toy. Adults are harder. The trick is to think small, useful and a little bit fun, and to mix things up so the stocking feels like a lucky dip rather than a shopping bag.
+Filling a kid's stocking takes five minutes. Chocolate coins, a toy, done. Grown-ups are trickier, and most adult stockings end up as a pile of novelty mugs nobody wanted.
 
-Here is a simple formula and 20 ideas that fit in a standard stocking.
+We use a simple four-part mix, and below are 20 small things that fit in a normal-sized stocking.
 
 ## The four-part stocking formula
 
@@ -24,7 +24,7 @@ If jerky is a hit, a full [jerky gift basket](@jerky-gifts/) makes a great main 
 ## Useful stocking stuffers
 
 6. A good pocket notebook and pen.
-7. A phone charging cable that is actually long enough.
+7. A phone charging cable that's actually long enough.
 8. A multi-tool or bottle opener keyring.
 9. Reusable coffee cup lids or a travel tumbler.
 10. A small LED book light.
@@ -49,10 +49,10 @@ If jerky is a hit, a full [jerky gift basket](@jerky-gifts/) makes a great main 
 
 Stockings for couples work best when they plan an evening together. Fill them with movie scratch cards, two packs of popcorn, two snack trays and a candle, and you have a date night ready to go. See our [date night at home ideas](@blog/date-night-at-home-ideas/) for more.
 
-## Make it feel special
+## A few finishing touches
 
 - **Put the best thing in the toe.** The last item out should be the favorite.
 - **Wrap two or three items.** A wrapped surprise in a stocking gets the biggest reaction.
-- **Add a note in the top.** One line about why you picked something goes a long way.
+- **Tuck a note in the top.** One line on why you picked something. People keep those.
 
-Looking for a bigger gift to go under the tree? See our [Christmas gifts](@christmas/) or try the [gift finder](@gift-finder/).
+Need a bigger gift for under the tree? See our [Christmas gifts](@christmas/) or try the [gift finder](@gift-finder/).

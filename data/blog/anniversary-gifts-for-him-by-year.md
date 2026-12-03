@@ -1,8 +1,8 @@
-{"title": "Anniversary gifts for him by year: traditional themes and modern ideas", "description": "Anniversary gift ideas for him by year, from paper to gold, with modern twists, plus easy date night ideas to celebrate at home.", "date": "2026-12-03", "img": "blog/anniversary-by-year", "img_alt": "Paper notes, a leather keyring, a wooden box and a red rose by candlelight", "category": "Gifts for him", "keyword": "anniversary gifts for him", "products": ["B0FXXZKL6B", "B0FS7WY5Z4", "B0FY3LP3CC"], "faq": [["What is the traditional gift for each anniversary year?", "Common US traditional themes include paper for the 1st, cotton for the 2nd, leather for the 3rd, fruit or flowers for the 4th, wood for the 5th, candy or iron for the 6th, tin or aluminum for the 10th, silver for the 25th and gold for the 50th. Lists differ a little between sources."], ["Do I have to follow the traditional theme?", "No. The themes are a fun starting point, not a rule. Many couples use them loosely or not at all."], ["What is a good anniversary gift that isn't expensive?", "A planned evening together: his favorite food, a film he loves and a handwritten note. Time and thought count for more than price."]], "order": 93}
+{"title": "Anniversary gifts for him, year by year", "description": "Anniversary gift ideas for him by year, from paper to gold, with modern twists, plus easy date night ideas to celebrate at home.", "date": "2026-12-03", "img": "blog/anniversary-by-year", "img_alt": "Paper notes, a leather keyring, a wooden box and a red rose by candlelight", "category": "Gifts for him", "keyword": "anniversary gifts for him", "products": ["B0FXXZKL6B", "B0FS7WY5Z4", "B0FY3LP3CC"], "faq": [["What's the traditional gift for each anniversary year?", "Common US traditional themes include paper for the 1st, cotton for the 2nd, leather for the 3rd, fruit or flowers for the 4th, wood for the 5th, candy or iron for the 6th, tin or aluminum for the 10th, silver for the 25th and gold for the 50th. Lists differ a little between sources."], ["Do I have to follow the traditional theme?", "No. The themes are a fun starting point, not a rule. Many couples use them loosely or not at all."], ["What's a good anniversary gift that isn't expensive?", "A planned evening together: his favorite food, a film he loves and a handwritten note. Time and thought count for more than price."]], "order": 93}
 ---
-Anniversary gifts are tricky. You want something more personal than a birthday gift and less predictable than flowers. The traditional anniversary themes are a handy starting point: one material per year, with plenty of room for creativity.
+An anniversary gift has to feel more personal than a birthday present, and flowers won't cut it for him. The old year-by-year themes (paper, cotton, leather and so on) give you somewhere to start.
 
-Lists vary a little from source to source. Below are the most common traditional themes, with gift ideas for him and a modern twist for each.
+The lists differ a bit depending on where you look. These are the usual US ones, with a gift idea for him next to each.
 
 ## Anniversary gift themes by year
 
@@ -22,15 +22,15 @@ Lists vary a little from source to source. Below are the most common traditional
 
 ## Ideas that suit any year
 
-Some gifts work whatever the number.
+A few ideas work for any year.
 
 ### A night in, planned for you
 
-After a few years, what most couples want is an evening that feels like a date without the effort of going out. Our [Movie Night Gift Basket with Scratch-Off Cards](@p/movie-night-gift-basket-with-scratch-cards/) has two snack trays, two retro popcorn bags, a theater candy assortment and movie scratch cards to pick the film. See more [date night at home ideas](@blog/date-night-at-home-ideas/).
+A few years in, most couples would take a proper evening at home over a night out. Our [Movie Night Gift Basket with Scratch-Off Cards](@p/movie-night-gift-basket-with-scratch-cards/) has two snack trays, two retro popcorn bags, a theater candy assortment and movie scratch cards to pick the film. See more [date night at home ideas](@blog/date-night-at-home-ideas/).
 
 ### His favorite snacks, gift-wrapped
 
-If he is a jerky man, the [Beef Jerky and Nuts Gift Basket](@p/jerky-and-nuts-gift-basket/) is a savory twist on the 6th-anniversary candy theme, or a simple treat for any year. It comes in a handmade jute bag, ready to give.
+If he's a jerky man, the [Beef Jerky and Nuts Gift Basket](@p/jerky-and-nuts-gift-basket/) is a savory twist on the 6th-anniversary candy theme, or a simple treat for any year. It comes in a handmade jute bag, ready to give.
 
 ### A year of films
 

@@ -1,6 +1,6 @@
-{"title": "How to choose a jerky gift basket he'll actually love", "description": "What to look for in a beef jerky gift basket: variety, flavors and spice levels, freshness, allergens and gift-ready packaging.", "date": "2026-12-03", "img": "blog/jerky-guide", "img_alt": "Rows of different beef jerky styles, meat sticks and nuts on a wooden board", "category": "Gift guides", "keyword": "jerky gift basket", "products": ["B0FS7WW34H", "B0FS7WY5Z4", "B0FXGJ581C"], "faq": [["How long does jerky in a gift basket last?", "Sealed jerky is shelf stable. Each pack shows its own best-by date; in our baskets every snack has at least 9 days of shelf life left when it ships, and most have much longer."], ["Is a jerky gift basket good for someone who doesn't like spicy food?", "Yes, if it has a range of flavors. Look for baskets that mix original, teriyaki or sweet styles with the hotter ones."], ["Does a jerky basket need to be refrigerated?", "Sealed packs do not. Once a pack is open, follow the storage note on that pack."]], "order": 95}
+{"title": "How to pick a jerky gift basket he'll love", "description": "What to look for in a beef jerky gift basket: variety, flavors and spice levels, freshness, allergens and gift-ready packaging.", "date": "2026-12-03", "img": "blog/jerky-guide", "img_alt": "Rows of different beef jerky styles, meat sticks and nuts on a wooden board", "category": "Gift guides", "keyword": "jerky gift basket", "products": ["B0FS7WW34H", "B0FS7WY5Z4", "B0FXGJ581C"], "faq": [["How long does jerky in a gift basket last?", "Sealed jerky is shelf stable. Each pack shows its own best-by date; in our baskets every snack has at least 9 days of shelf life left when it ships, and most have much longer."], ["Is a jerky gift basket good for someone who doesn't like spicy food?", "Yes, if it has a range of flavors. Look for baskets that mix original, teriyaki or sweet styles with the hotter ones."], ["Does a jerky basket need to be refrigerated?", "Sealed packs don't. Once a pack is open, follow the storage note on that pack."]], "order": 95}
 ---
-A jerky gift basket is one of the easiest gifts to get right for a man. No sizes, no taste in decor, nothing to assemble, and it gets eaten. But not every basket is equal. Here is what we look at, as people who make them.
+Jerky is about as safe as gifts for men get. No sizes, no style to guess, nothing to put together, and it gets eaten. Baskets vary a lot, though. We choose what goes into ours, and these are the things we check.
 
 ## 1. Variety beats volume
 
@@ -8,7 +8,7 @@ A basket with twenty packs of the same jerky is a bulk buy, not a gift. Look for
 
 - **Different styles:** classic beef jerky strips, slim meat sticks, beef bars and chicken jerky. Each has its own texture, from tender to chewy to snappy.
 - **Different flavors:** original, teriyaki, black pepper, sweet and spicy, hot.
-- **Well-known brands next to smaller ones**, so there is something familiar and something new.
+- **Well-known brands next to smaller ones**, so there's something familiar and something new.
 
 Our [Jerky Gift Basket for Men](@p/jerky-gift-basket/) is built this way: jerky sticks, large beef jerky packs, beef bars, chicken jerky and traditional jerky, with a range of flavors and spice levels.
 
@@ -22,7 +22,7 @@ Jerky is shelf stable, but best-by dates still matter, especially if the gift wi
 
 ## 4. Think about allergens
 
-Jerky marinades can contain soy, wheat or other allergens, and some baskets include nuts. If you are buying for someone with an allergy, check the ingredient list on the listing. Our [Beef Jerky and Nuts Gift Basket](@p/jerky-and-nuts-gift-basket/) contains three portions of nuts and is not suitable for anyone with a nut allergy; the classic basket has no added nut portions.
+Jerky marinades can contain soy, wheat or other allergens, and some baskets include nuts. If you're buying for someone with an allergy, check the ingredient list on the listing. Our [Beef Jerky and Nuts Gift Basket](@p/jerky-and-nuts-gift-basket/) contains three portions of nuts and isn't suitable for anyone with a nut allergy; the classic basket has no added nut portions.
 
 ## 5. Packaging matters more than you think
 
@@ -30,7 +30,7 @@ The difference between "a bag of snacks" and "a gift" is often the packaging. Th
 
 - **Ready to give**, with no wrapping needed.
 - **Reusable**, so the container is part of the gift. Our baskets come in a handmade designer jute bag that can be used again.
-- **Sturdy enough to ship**, so it does not arrive crushed.
+- **Sturdy enough to ship**, so it doesn't arrive crushed.
 
 ## 6. Match the basket to the occasion
 

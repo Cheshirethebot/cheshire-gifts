@@ -1,8 +1,8 @@
-{"title": "What to get a dad who says he wants nothing", "description": "Your dad says he wants nothing? Here is what to get him instead: snacks he'll finish, time together and small upgrades, with ideas for every budget.", "date": "2026-12-03", "img": "blog/dad-wants-nothing", "img_alt": "A man's hands opening a black burlap gift bag of jerky on a workshop bench", "category": "Gifts for him", "keyword": "gifts for dad who wants nothing", "products": ["B0FS7WW34H", "B0FXGJ581C", "B0FVG3TQQ7"], "faq": [["What do you get a dad who doesn't want anything?", "Something he can enjoy without having to find a place for it: his favorite snacks, a shared outing, or a better version of something he uses every day."], ["What is a good last-minute gift for dad?", "A gift-ready food basket ordered on Amazon. Amazon shows the delivery date before you pay, so you can check it arrives in time."], ["Is a gift card a bad idea for dad?", "Not bad, but it can feel impersonal. Pair it with a handwritten note about what you hope he does with it."]], "order": 96}
+{"title": "What to get a dad who says he wants nothing", "description": "Dad says he wants nothing? Get him one of these instead: snacks he'll finish, time together and small upgrades, with ideas for every budget.", "date": "2026-12-03", "img": "blog/dad-wants-nothing", "img_alt": "A man's hands opening a black burlap gift bag of jerky on a workshop bench", "category": "Gifts for him", "keyword": "gifts for dad who wants nothing", "products": ["B0FS7WW34H", "B0FXGJ581C", "B0FVG3TQQ7"], "faq": [["What do you get a dad who doesn't want anything?", "Something he can enjoy without having to find a place for it: his favorite snacks, a shared outing, or a better version of something he uses every day."], ["What's a good last-minute gift for dad?", "A gift-ready food basket ordered on Amazon. Amazon shows the delivery date before you pay, so you can check it arrives in time."], ["Is a gift card a bad idea for dad?", "Not bad, but it can feel impersonal. Pair it with a handwritten note about what you hope he does with it."]], "order": 96}
 ---
-"I don't want anything." Every dad says it, every year. Usually it means one of three things: he does not want you to spend money, he does not want more clutter, or he honestly cannot think of anything.
+"Don't get me anything." Every year. What he usually means is one of three things: don't spend money on me, don't give me more clutter, or he really can't think of anything.
 
-All three have the same answer: give him something he will **enjoy without having to keep**.
+The fix is the same for all three. Get him something he'll **enjoy without having to keep**.
 
 ## 1. Give him the snacks he never buys himself
 
@@ -14,7 +14,7 @@ Dads are famous for eating the last of everyone else's snacks and never buying t
 
 ## 2. Give him time instead of things
 
-Many dads, when pressed, admit what they want is more time with their kids.
+Push a little and most dads will admit it: they'd like to see you more.
 
 - **A family movie night** at his place, with snacks and a film he picks. A [Movie Night Gift Basket](@p/movie-night-gift-basket/) has the snack trays, popcorn bags and theater candy covered.
 - **Breakfast out**, just the two of you.
@@ -30,7 +30,7 @@ Watch for the worn-out thing he refuses to replace.
 - Slippers flattened years ago.
 - A flashlight that only works if you shake it.
 
-Buy the good version. He will notice every day.
+Buy the good version. He won'tice every day.
 
 ## 4. Make it personal
 
@@ -51,6 +51,6 @@ Prices on Amazon change; check the current price when you order.
 
 ## Make sure it arrives in time
 
-If you are ordering online, check the delivery date at checkout before you pay. You can send a Cheshire Gifts basket straight to his door by choosing his address on Amazon.
+If you're ordering online, check the delivery date at checkout before you pay. You can send a Cheshire Gifts basket straight to his door by choosing his address on Amazon.
 
 More ideas for him: [gifts for dad](@gifts-for-dad/) and [gifts for men who have everything](@blog/gifts-for-men-who-have-everything/).

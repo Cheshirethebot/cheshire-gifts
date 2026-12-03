@@ -1,6 +1,6 @@
-{"title": "Date night at home: 12 ideas that feel like going out", "description": "Easy date night at home ideas for couples: movie nights, themed dinners, games and small touches that make a night in feel special.", "date": "2026-12-03", "img": "blog/date-night", "img_alt": "A couple on a teal sofa with snack trays and candles, watching a projected film", "category": "Movie night", "keyword": "date night at home ideas", "products": ["B0FXXZKL6B", "B0FY3LP3CC", "B0FS7VQJ38", "B0FS7WY5Z4"], "faq": [["How do you make a date night at home special?", "Change the setting: different lighting, phones away, dressing up a little and one thing you would not do on a normal evening."], ["What is a cheap date night at home?", "A movie night with homemade popcorn, a scratch card to pick the film and a blanket fort costs very little and feels like an event."], ["How often should couples have date night?", "There is no rule. Many couples aim for once a week or every other week; consistency matters more than the plan."]], "order": 91}
+{"title": "12 date night at home ideas that feel like a night out", "description": "Easy date night at home ideas for couples: movie nights, themed dinners, games and small touches that make a night in feel special.", "date": "2026-12-03", "img": "blog/date-night", "img_alt": "A couple on a teal sofa with snack trays and candles, watching a projected film", "category": "Movie night", "keyword": "date night at home ideas", "products": ["B0FXXZKL6B", "B0FY3LP3CC", "B0FS7VQJ38", "B0FS7WY5Z4"], "faq": [["How do you make a date night at home special?", "Change the setting: different lighting, phones away, dressing up a little and one thing you wouldn't do on a normal evening."], ["What's a cheap date night at home?", "A movie night with homemade popcorn, a scratch card to pick the film and a blanket fort costs very little and feels like an event."], ["How often should couples have date night?", "There's no rule. Many couples aim for once a week or every other week; consistency matters more than the plan."]], "order": 91}
 ---
-Going out is great, but between babysitters, bookings and the bill, a date night at home is often the one that actually happens. The difference between "another night on the sofa" and a date is a little planning. Here are 12 ideas.
+Going out is great. Then you add the babysitter, the booking and the bill, and somehow it never happens. A night in is the date you'll actually have. What turns it from "another night on the sofa" into a date is about ten minutes of planning.
 
 ## Movie night dates
 
@@ -42,7 +42,7 @@ Two-player card games, a puzzle, or a trivia quiz you write about each other.
 
 ### 9. Blanket fort
 
-It sounds childish until you are in one. Fairy lights, pillows, a laptop and snacks.
+Childish? Yes. Fun? Also yes. Fairy lights, pillows, a laptop and snacks.
 
 ### 10. Paint and sip
 

@@ -1,6 +1,6 @@
-{"title": "Family movie night ideas: how to make a night in feel like an event", "description": "Easy family movie night ideas: how to pick the film, set up snacks, and make a night in feel special. From Cheshire Gifts.", "date": "2026-12-03", "img": "oa/family-movie-night", "img_alt": "A family on the sofa with popcorn and snack trays, watching a film", "category": "Movie night", "keyword": "family movie night ideas", "products": ["B0FVG3TQQ7", "B0FSD3J6S5", "B0FXXZKL6B", "B0H5WSCZSX"], "faq": [["What do you need for a family movie night?", "A film chosen in advance, snacks for everyone, blankets and dim lights. Snack trays keep it tidy."], ["How often should you have family movie night?", "Weekly or monthly both work. What matters is keeping the same night so it becomes a habit."]], "order": 89}
+{"title": "Family movie night ideas that make a night in feel like an event", "description": "Easy family movie night ideas: how to pick the film, set up snacks, and make a night in feel special. From Cheshire Gifts.", "date": "2026-12-03", "img": "oa/family-movie-night", "img_alt": "A family on the sofa with popcorn and snack trays, watching a film", "category": "Movie night", "keyword": "family movie night ideas", "products": ["B0FVG3TQQ7", "B0FSD3J6S5", "B0FXXZKL6B", "B0H5WSCZSX"], "faq": [["What do you need for a family movie night?", "A film chosen in advance, snacks for everyone, blankets and dim lights. Snack trays keep it tidy."], ["How often should you have family movie night?", "Weekly or monthly both work. What matters is keeping the same night so it becomes a habit."]], "order": 89}
 ---
-A movie night at home costs a fraction of the cinema, and with a little setup it feels like more of an event. Here is how we do it at home, step by step.
+A movie night at home costs a fraction of a cinema trip. Put ten minutes into the setup and the kids will talk about it all week. This is the routine we'd suggest.
 
 ## 1. Settle the film before anyone sits down
 
@@ -16,7 +16,7 @@ Dim the main lights, add string lights or candles in jars, pile up blankets and 
 
 ## 4. Put the phones in a basket
 
-Agree on it before the film starts. It is the single biggest difference between watching together and being in the same room.
+Agree on it before the film starts. It's the single biggest difference between watching together and being in the same room.
 
 ## 5. Add a theme now and then
 

@@ -1,6 +1,6 @@
-{"title": "Movie night snack tray ideas: how to fill one for kids, adults and parties", "description": "Movie night snack tray ideas: what to put in each compartment, sweet and savory combos, themed trays for holidays and tips for parties.", "date": "2026-12-03", "img": "blog/snack-trays", "img_alt": "Four cardboard movie night snack trays filled with popcorn, candy and pretzels", "category": "Movie night", "keyword": "movie night snack tray ideas", "products": ["B0FSD3J6S5", "B0FS7X122L", "B0FXGTH19L", "B0FVG3TQQ7"], "faq": [["What do you put in a movie night snack tray?", "A popcorn box, one sweet snack, one salty snack and a drink. Add a small surprise like a chocolate or a mini candy bar."], ["How big are movie night snack trays?", "Ours measure 5 x 9.5 x 2 inches, with a popcorn box of 9.5 x 3.5 inches. Each tray has compartments for snacks, the popcorn box and a cup."], ["How many trays do I need for a party?", "One per guest, plus one or two spares. Our 36-piece set has 12 trays and 24 popcorn boxes."]], "order": 92}
+{"title": "Movie night snack tray ideas for kids, grown-ups and parties", "description": "Movie night snack tray ideas: what to put in each compartment, sweet and savory combos, themed trays for holidays and tips for parties.", "date": "2026-12-03", "img": "blog/snack-trays", "img_alt": "Four cardboard movie night snack trays filled with popcorn, candy and pretzels", "category": "Movie night", "keyword": "movie night snack tray ideas", "products": ["B0FSD3J6S5", "B0FS7X122L", "B0FXGTH19L", "B0FVG3TQQ7"], "faq": [["What do you put in a movie night snack tray?", "A popcorn box, one sweet snack, one salty snack and a drink. Add a small surprise like a chocolate or a mini candy bar."], ["How big are movie night snack trays?", "Ours measure 5 x 9.5 x 2 inches, with a popcorn box of 9.5 x 3.5 inches. Each tray has compartments for snacks, the popcorn box and a cup."], ["How many trays do I need for a party?", "One per guest, plus one or two spares. Our 36-piece set has 12 trays and 24 popcorn boxes."]], "order": 92}
 ---
-A snack tray turns "pass the bowl" into a proper movie night. Everyone gets their own, nobody fights over the last handful of popcorn, and the sofa stays cleaner. Here is how to fill one, with combinations for every crowd.
+With a snack tray each, there's no passing the bowl down the sofa and no fight over the last handful of popcorn. The couch stays cleaner too. We design our own trays, so we've filled a few. These are the combinations that work.
 
 ## The basic formula
 
@@ -19,7 +19,7 @@ Our [Movie Night Snack Trays and Popcorn Boxes](@p/movie-night-supplies-36/) are
 - **Rainbow:** colorful candy, fruit pieces, veggie straws.
 - **Lighter option:** air-popped popcorn, apple slices, cheese cubes, water.
 
-Tip: pre-fill the trays before the film starts and put them on a baking sheet, so you can carry them to the sofa in one trip.
+Fill the trays before the film starts and put them on a baking sheet, so you can carry them to the sofa in one trip.
 
 ## Snack tray ideas for adults
 
@@ -57,6 +57,6 @@ Party tips:
 
 ## Want it all in one box?
 
-For a gift, or a night when you do not want to shop, the [Movie Night Gift Basket](@p/movie-night-gift-basket/) has two snack trays, two retro popcorn bags and a theater candy box. Add drinks and a film and you are done.
+For a gift, or a night when you don't want to shop, the [Movie Night Gift Basket](@p/movie-night-gift-basket/) has two snack trays, two retro popcorn bags and a theater candy box. Add drinks and a film and you're done.
 
 Read next: [family movie night ideas](@blog/family-movie-night-ideas/) and [date night at home ideas](@blog/date-night-at-home-ideas/).

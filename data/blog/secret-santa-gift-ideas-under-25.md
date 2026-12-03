@@ -1,17 +1,17 @@
-{"title": "Secret Santa gift ideas under $25 that people actually want", "description": "Secret Santa gift ideas under $25 for coworkers, friends and family: snacks, games and small gifts that get used, not regifted.", "date": "2026-12-03", "img": "blog/secret-santa", "img_alt": "Small wrapped Secret Santa gifts with coral ribbons on an office table", "category": "Christmas", "keyword": "secret santa gift ideas under 25", "products": ["B0FY3LP3CC", "B0FS7X122L", "B0H5WSCZSX", "B0FSD3J6S5"], "faq": [["What is a good Secret Santa budget?", "Most office exchanges set $20 to $25. It is enough for something thoughtful without putting pressure on anyone."], ["What if I don't know the person well?", "Choose something consumable or shareable, like good snacks or a game. It suits almost anyone and never ends up in a drawer."], ["Is food a good Secret Santa gift?", "Yes, as long as you avoid common allergens when you are unsure. Check the label for nuts, and choose sealed, shelf-stable snacks."]], "order": 99}
+{"title": "Secret Santa gifts under $25 people will really use", "description": "Secret Santa gift ideas under $25 for coworkers, friends and family: snacks, games and small gifts that get used, not regifted.", "date": "2026-12-03", "img": "blog/secret-santa", "img_alt": "Small wrapped Secret Santa gifts with coral ribbons on an office table", "category": "Christmas", "keyword": "secret santa gift ideas under 25", "products": ["B0FY3LP3CC", "B0FS7X122L", "B0H5WSCZSX", "B0FSD3J6S5"], "faq": [["What's a good Secret Santa budget?", "Most office exchanges set $20 to $25. It's enough for something thoughtful without putting pressure on anyone."], ["What if I don't know the person well?", "Choose something consumable or shareable, like good snacks or a game. It suits almost anyone and never ends up in a drawer."], ["Is food a good Secret Santa gift?", "Yes, as long as you avoid common allergens when you're unsure. Check the label for nuts, and choose sealed, shelf-stable snacks."]], "order": 99}
 ---
-Secret Santa is fun until you have to buy the gift. You have a name, a $25 limit and no idea what that person likes. The good news: the best Secret Santa gifts are rarely clever. They are things people use up, share or play with, so they never end up regifted next year.
+You've drawn a name, the limit's $25, and you've spoken to this person maybe twice. Sound familiar? The gifts that go down best at office exchanges usually aren't clever. They're things people eat, share or play with, so they don't get quietly regifted next December.
 
-Here are our favorite ideas under $25, grouped by how well you know the person.
+We've sorted our picks by how well you know the person.
 
 ## If you don't know them well
 
 When you have only a name and a desk location, play it safe and choose something almost everyone enjoys.
 
-- **Good snacks.** A small box of sweet and savory treats goes down well in any office. Pick sealed, shelf-stable snacks and check the label for nuts if you are unsure about allergies.
-- **A mug and hot chocolate.** Classic for a reason, especially in a cold December.
+- **Good snacks.** A small box of sweet and savory treats goes down well in any office. Pick sealed, shelf-stable snacks and check the label for nuts if you're unsure about allergies.
+- **A mug and hot chocolate.** Predictable, sure, but it gets used every morning.
 - **A card game for the break room.** Something quick that the whole team can play.
-- **Cozy socks.** Nobody has ever complained about warm socks in winter.
+- **Cozy socks.** Boring? Maybe. Still the first thing people grab from the pile.
 
 ## If you know them a little
 
@@ -24,7 +24,7 @@ Use one detail you do know: a hobby, a favorite show, the snack they always brin
 
 ## If you know them well
 
-Now you can be personal. Think about something they would never buy for themselves.
+Now you can get personal. Go for something they'd never buy for themselves.
 
 - **A countdown they can enjoy all month:** our [Christmas Movie Advent Calendar](@p/christmas-movie-advent-calendar/) has 50 scratch cards, two a day, each revealing a holiday film with trivia on the back.
 - **A "night in" kit:** popcorn, a candy selection and a snack tray, wrapped together.
@@ -55,4 +55,4 @@ Prices on Amazon change; check the current price before you buy.
 - Joke gifts that could embarrass someone in front of the team.
 - Anything that needs the recipient to buy something else to use it.
 
-Need more ideas? Try our [gift finder](@gift-finder/): pick who it is for, the occasion and your budget, and it suggests up to three gifts.
+Need more ideas? Try our [gift finder](@gift-finder/): pick who it's for, the occasion and your budget, and it suggests up to three gifts.

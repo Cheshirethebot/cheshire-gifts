@@ -51,7 +51,7 @@
  {
   "slug": "cookies",
   "title": "Cookie policy",
-  "description": "cheshire.gifts sets no cookies of its own. Here is what that means and what happens on Amazon.",
+  "description": "cheshire.gifts sets no cookies of its own. What that means, and what happens when you go to Amazon.",
   "policy": true,
   "body": "<h2>Cookies on this site</h2><p>cheshire.gifts does not set any cookies of its own: no advertising cookies, no analytics cookies and no tracking pixels. That is why you do not see a cookie banner.</p>\n<h2>Buy-click counts</h2><p>We may count which Buy on Amazon buttons are pressed, without any cookie and without any information that identifies you.</p>\n<h2>Amazon</h2><p>When you follow a link to Amazon.com, Amazon may set its own cookies under <a href=\"https://www.amazon.com/gp/help/customer/display.html?nodeId=201890250\" rel=\"noopener\">Amazon's cookie notice</a>.</p>\n<h2>Changes</h2><p>If we ever add cookies, we will update this page and ask for your consent where the law requires it.</p><p class=\"note\">Last updated {{updated}}. Draft for the owner to review before launch; not legal advice.</p>"
  }

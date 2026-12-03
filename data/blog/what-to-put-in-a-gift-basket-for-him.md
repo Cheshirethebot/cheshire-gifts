@@ -1,10 +1,10 @@
 {"title": "What to put in a gift basket for a man", "description": "What to put in a gift basket for him: snacks, a reusable bag and a personal touch. Ideas from the makers of the Cheshire Gifts jerky basket.", "date": "2026-12-03", "img": "oa/fathers-day", "img_alt": "Beef jerky, meat sticks and a jute gift bag on a wooden board", "category": "Gift guides", "keyword": "gift basket for him", "products": ["B0FS7WW34H", "B0FS7WY5Z4", "B0FXGJ581C"], "faq": [["What should be in a gift basket for a man?", "Savory snacks like jerky and nuts, one sweet item, a reusable bag or box and a handwritten card."], ["How do I keep a homemade gift basket fresh?", "Use sealed, shelf-stable snacks and check the best-by dates before you pack it."]], "order": 88}
 ---
-A good gift basket for a man has three things: something he will eat, something he will keep, and something that says it is from you. Get those right and the rest is decoration.
+A good gift basket for a man has three things: something he'll eat, something he'll keep, and something that says it's from you. Get those right and the rest is decoration.
 
 ## Something to eat
 
-Jerky is the classic: it travels, it keeps, and there is a flavor for every taste. Mix beef jerky packs, jerky sticks and beef bars; add nuts for crunch. Other good fillers:
+Jerky is the classic: it travels, it keeps, and there's a flavor for every taste. Mix beef jerky packs, jerky sticks and beef bars; add nuts for crunch. Other good fillers:
 
 - Hot sauce or a spice rub for the grill.
 - Good coffee beans or specialty tea.

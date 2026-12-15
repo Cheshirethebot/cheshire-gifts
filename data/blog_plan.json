@@ -1,7 +1,7 @@
 {"_note": "Weekly blog queue. The scheduled task takes the first item with status 'planned' whose date is today or earlier (or the next one), writes it, then sets status 'published' and the slug. Add or reorder topics freely; keep seasonal ones 3 to 6 weeks before the occasion.",
  "posts": [
-  {"date": "2026-12-08", "topic": "Last-minute Christmas gifts for men (and how to check they arrive in time on Amazon)", "keyword": "last minute christmas gifts for men", "products": ["B0FXGJ581C", "B0FS7WW34H", "B0FY3LP3CC"], "status": "planned"},
-  {"date": "2026-12-15", "topic": "New Year's Eve at home: party snack and movie night ideas", "keyword": "new years eve at home ideas", "products": ["B0FSD3J6S5", "B0FVG3TQQ7"], "status": "planned"},
+  {"date": "2026-12-08", "topic": "Last-minute Christmas gifts for men (and how to check they arrive in time on Amazon)", "keyword": "last minute christmas gifts for men", "products": ["B0FXGJ581C", "B0FS7WW34H", "B0FY3LP3CC"], "status": "published", "slug": "last-minute-christmas-gifts-for-men"},
+  {"date": "2026-12-15", "topic": "New Year's Eve at home: party snack and movie night ideas", "keyword": "new years eve at home ideas", "products": ["B0FSD3J6S5", "B0FVG3TQQ7"], "status": "published", "slug": "new-years-eve-at-home-ideas"},
   {"date": "2026-12-22", "topic": "How to host a holiday movie marathon", "keyword": "holiday movie marathon", "products": ["B0FXGTH19L", "B0FY3LP3CC", "B0H5WSCZSX"], "status": "planned"},
   {"date": "2026-12-29", "topic": "A movie a week: how to run a 52-film challenge with your family or partner", "keyword": "52 movie challenge", "products": ["B0FY3LP3CC", "B0FS7VQJ38", "B0FSD3J6S5"], "status": "planned"},
   {"date": "2027-01-05", "topic": "Game day snack ideas for watching football at home", "keyword": "game day snack ideas", "products": ["B0FSD3J6S5", "B0FS7WW34H"], "status": "planned"},
